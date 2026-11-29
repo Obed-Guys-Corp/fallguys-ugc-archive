@@ -13,38 +13,38 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~224,622**
+- Total indexed levels: **~224,624**
 - Size: **~17.7 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **167,825** levels
-- GAMEMODE_SURVIVAL: **32,156** levels
+- GAMEMODE_SURVIVAL: **32,158** levels
 - GAMEMODE_POINTS: **23,503** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **179,180** levels
-- THEME_RETRO: **44,303** levels
+- THEME_VANILLA: **179,181** levels
+- THEME_RETRO: **44,304** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **160,081** levels
+- None: **160,082** levels
 - Hard: **18,048** levels
-- Parkour: **17,735** levels
+- Parkour: **17,736** levels
 - Art: **13,259** levels
 - Chill: **13,072** levels
 - Quick: **12,179** levels
 - Hangout: **11,412** levels
 - Long: **8,008** levels
-- Practice: **6,037** levels
+- Practice: **6,038** levels
 - falljam: **6,027** levels
 - Prank: **4,560** levels
 - Puzzle: **3,226** levels
 - Co-op: **2,960** levels
 ### Platforms
-- switch: **59,599** levels
+- switch: **59,600** levels
 - ps5: **52,833** levels
 - ps4: **36,825** levels
 - pc_egs: **35,050** levels
-- xsx: **19,990** levels
+- xsx: **19,991** levels
 - xb1: **7,897** levels
 - pc_steam: **6,246** levels
 - win: **6,170** levels
@@ -56,7 +56,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 ### Music
 - Fall 'n' Roll: **66,690** levels
 - Digifal Guys: **17,693** levels
-- Final Fall: **9,495** levels
+- Final Fall: **9,496** levels
 - Tentacle Tantrum: **9,073** levels
 - Falling Stars (Chugu Bam Bam): **7,590** levels
 - Bean Thieves: **7,472** levels
@@ -83,7 +83,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Satellite Scramble: **2,566** levels
 - Winter Fallympics: **2,462** levels
 - Grand Festifall: **2,365** levels
-- Of Fables And Falling: **2,314** levels
+- Of Fables And Falling: **2,315** levels
 - Sunken Seacrets: **2,252** levels
 - Beanary Computing: **2,221** levels
 - Main Room Beanstep: **2,083** levels
@@ -91,8 +91,8 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Sir Falls-A-Lot (William Fell): **1,523** levels
 - Virtual Beanity: **1,475** levels
 ### Versions
-- 21.3.0: **24,893** levels
-- 21.3.1: **16,926** levels
+- 21.3.0: **24,894** levels
+- 21.3.1: **16,927** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -134,7 +134,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,454** levels
-- Explore: **10,534** levels
+- Explore: **10,536** levels
 - Discord: **3,628** levels
 - BotLookup: **5** levels
 - Web: **1** level
