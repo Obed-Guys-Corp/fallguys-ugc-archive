@@ -13,20 +13,20 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~224,723**
+- Total indexed levels: **~224,728**
 - Size: **~17.7 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **167,909** levels
-- GAMEMODE_SURVIVAL: **32,168** levels
+- GAMEMODE_SURVIVAL: **32,173** levels
 - GAMEMODE_POINTS: **23,508** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **179,264** levels
-- THEME_RETRO: **44,320** levels
+- THEME_VANILLA: **179,267** levels
+- THEME_RETRO: **44,322** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **160,150** levels
+- None: **160,155** levels
 - Hard: **18,060** levels
 - Parkour: **17,742** levels
 - Art: **13,263** levels
@@ -40,10 +40,10 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Puzzle: **3,229** levels
 - Co-op: **2,963** levels
 ### Platforms
-- switch: **59,644** levels
+- switch: **59,645** levels
 - ps5: **52,851** levels
 - ps4: **36,839** levels
-- pc_egs: **35,060** levels
+- pc_egs: **35,064** levels
 - xsx: **19,998** levels
 - xb1: **7,900** levels
 - pc_steam: **6,249** levels
@@ -66,17 +66,17 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Beans of the Round Table: **5,146** levels
 - Chill Your Beans: **4,892** levels
 - Long Wall: **4,636** levels
-- Clumsy Shuffle: **4,575** levels
+- Clumsy Shuffle: **4,576** levels
 - Falloween: **4,558** levels
-- Orbital Tumbling: **4,513** levels
+- Orbital Tumbling: **4,514** levels
 - Falling (in Love) on the Dancefloor: **4,413** levels
-- Fall For The Team: **4,371** levels
+- Fall For The Team: **4,372** levels
 - DnB (Drum & Beans): **4,332** levels
 - Carousel Stumble: **4,176** levels
-- Chimney Bean Bebop: **3,923** levels
+- Chimney Bean Bebop: **3,924** levels
 - Temple Tumble: **3,844** levels
 - Survive The Fall: **3,675** levels
-- Fall for the Queen Bean: **3,481** levels
+- Fall for the Queen Bean: **3,482** levels
 - Future Utobeania: **2,938** levels
 - Rumbling Waterfall: **2,913** levels
 - Crown Stack Overflow: **2,660** levels
@@ -92,7 +92,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Virtual Beanity: **1,475** levels
 ### Versions
 - 21.3.0: **24,894** levels
-- 21.3.1: **17,026** levels
+- 21.3.1: **17,031** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -134,7 +134,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,448** levels
-- Explore: **10,641** levels
+- Explore: **10,646** levels
 - Discord: **3,628** levels
 - BotLookup: **5** levels
 - Web: **1** level
