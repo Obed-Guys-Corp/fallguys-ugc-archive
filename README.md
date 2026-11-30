@@ -13,23 +13,23 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~224,632**
+- Total indexed levels: **~224,633**
 - Size: **~17.7 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **167,833** levels
-- GAMEMODE_SURVIVAL: **32,158** levels
+- GAMEMODE_SURVIVAL: **32,159** levels
 - GAMEMODE_POINTS: **23,503** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **179,185** levels
+- THEME_VANILLA: **179,186** levels
 - THEME_RETRO: **44,308** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
 - None: **160,087** levels
-- Hard: **18,048** levels
+- Hard: **18,049** levels
 - Parkour: **17,737** levels
-- Art: **13,259** levels
+- Art: **13,260** levels
 - Chill: **13,072** levels
 - Quick: **12,179** levels
 - Hangout: **11,414** levels
@@ -40,7 +40,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Puzzle: **3,226** levels
 - Co-op: **2,961** levels
 ### Platforms
-- switch: **59,604** levels
+- switch: **59,605** levels
 - ps5: **52,834** levels
 - ps4: **36,827** levels
 - pc_egs: **35,051** levels
@@ -74,7 +74,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - DnB (Drum & Beans): **4,328** levels
 - Carousel Stumble: **4,174** levels
 - Chimney Bean Bebop: **3,922** levels
-- Temple Tumble: **3,839** levels
+- Temple Tumble: **3,840** levels
 - Survive The Fall: **3,674** levels
 - Fall for the Queen Bean: **3,479** levels
 - Future Utobeania: **2,937** levels
@@ -92,7 +92,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Virtual Beanity: **1,475** levels
 ### Versions
 - 21.3.0: **24,894** levels
-- 21.3.1: **16,935** levels
+- 21.3.1: **16,936** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -134,7 +134,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,452** levels
-- Explore: **10,546** levels
+- Explore: **10,547** levels
 - Discord: **3,628** levels
 - BotLookup: **5** levels
 - Web: **1** level
