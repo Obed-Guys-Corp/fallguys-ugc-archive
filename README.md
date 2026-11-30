@@ -13,25 +13,25 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~224,633**
+- Total indexed levels: **~224,641**
 - Size: **~17.7 GB**
 ### Gamemodes
-- GAMEMODE_GAUNTLET: **167,833** levels
+- GAMEMODE_GAUNTLET: **167,841** levels
 - GAMEMODE_SURVIVAL: **32,159** levels
 - GAMEMODE_POINTS: **23,503** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **179,186** levels
-- THEME_RETRO: **44,308** levels
+- THEME_VANILLA: **179,193** levels
+- THEME_RETRO: **44,309** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **160,087** levels
-- Hard: **18,049** levels
+- None: **160,094** levels
+- Hard: **18,050** levels
 - Parkour: **17,737** levels
 - Art: **13,260** levels
 - Chill: **13,072** levels
-- Quick: **12,179** levels
+- Quick: **12,180** levels
 - Hangout: **11,414** levels
 - Long: **8,009** levels
 - Practice: **6,038** levels
@@ -40,11 +40,11 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Puzzle: **3,226** levels
 - Co-op: **2,961** levels
 ### Platforms
-- switch: **59,605** levels
-- ps5: **52,834** levels
-- ps4: **36,827** levels
+- switch: **59,610** levels
+- ps5: **52,835** levels
+- ps4: **36,828** levels
 - pc_egs: **35,051** levels
-- xsx: **19,991** levels
+- xsx: **19,992** levels
 - xb1: **7,897** levels
 - pc_steam: **6,246** levels
 - win: **6,170** levels
@@ -54,16 +54,16 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - android: **1** level
 - ports3_1: **1** level
 ### Music
-- Fall 'n' Roll: **66,690** levels
+- Fall 'n' Roll: **66,694** levels
 - Digifal Guys: **17,696** levels
 - Final Fall: **9,496** levels
 - Tentacle Tantrum: **9,074** levels
 - Falling Stars (Chugu Bam Bam): **7,592** levels
 - Bean Thieves: **7,472** levels
-- Yatta Yatta: **6,338** levels
+- Yatta Yatta: **6,339** levels
 - Random: **5,219** levels
 - Scubabeans: **5,166** levels
-- Beans of the Round Table: **5,142** levels
+- Beans of the Round Table: **5,143** levels
 - Chill Your Beans: **4,891** levels
 - Long Wall: **4,633** levels
 - Clumsy Shuffle: **4,570** levels
@@ -71,7 +71,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Orbital Tumbling: **4,510** levels
 - Falling (in Love) on the Dancefloor: **4,411** levels
 - Fall For The Team: **4,370** levels
-- DnB (Drum & Beans): **4,328** levels
+- DnB (Drum & Beans): **4,329** levels
 - Carousel Stumble: **4,174** levels
 - Chimney Bean Bebop: **3,922** levels
 - Temple Tumble: **3,840** levels
@@ -86,13 +86,13 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Of Fables And Falling: **2,315** levels
 - Sunken Seacrets: **2,252** levels
 - Beanary Computing: **2,221** levels
-- Main Room Beanstep: **2,083** levels
+- Main Room Beanstep: **2,084** levels
 - Skis On Beans: **1,619** levels
 - Sir Falls-A-Lot (William Fell): **1,523** levels
 - Virtual Beanity: **1,475** levels
 ### Versions
 - 21.3.0: **24,894** levels
-- 21.3.1: **16,936** levels
+- 21.3.1: **16,944** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -134,7 +134,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,452** levels
-- Explore: **10,547** levels
+- Explore: **10,555** levels
 - Discord: **3,628** levels
 - BotLookup: **5** levels
 - Web: **1** level
