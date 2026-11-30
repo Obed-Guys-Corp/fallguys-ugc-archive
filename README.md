@@ -13,20 +13,20 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~224,721**
+- Total indexed levels: **~224,722**
 - Size: **~17.7 GB**
 ### Gamemodes
-- GAMEMODE_GAUNTLET: **167,908** levels
+- GAMEMODE_GAUNTLET: **167,909** levels
 - GAMEMODE_SURVIVAL: **32,167** levels
 - GAMEMODE_POINTS: **23,508** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **179,262** levels
+- THEME_VANILLA: **179,263** levels
 - THEME_RETRO: **44,320** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **160,148** levels
+- None: **160,149** levels
 - Hard: **18,060** levels
 - Parkour: **17,742** levels
 - Art: **13,263** levels
@@ -41,7 +41,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Co-op: **2,963** levels
 ### Platforms
 - switch: **59,643** levels
-- ps5: **52,850** levels
+- ps5: **52,851** levels
 - ps4: **36,839** levels
 - pc_egs: **35,060** levels
 - xsx: **19,998** levels
@@ -74,7 +74,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - DnB (Drum & Beans): **4,332** levels
 - Carousel Stumble: **4,176** levels
 - Chimney Bean Bebop: **3,923** levels
-- Temple Tumble: **3,843** levels
+- Temple Tumble: **3,844** levels
 - Survive The Fall: **3,675** levels
 - Fall for the Queen Bean: **3,481** levels
 - Future Utobeania: **2,938** levels
@@ -92,7 +92,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Virtual Beanity: **1,475** levels
 ### Versions
 - 21.3.0: **24,894** levels
-- 21.3.1: **17,024** levels
+- 21.3.1: **17,025** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -134,7 +134,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,448** levels
-- Explore: **10,639** levels
+- Explore: **10,640** levels
 - Discord: **3,628** levels
 - BotLookup: **5** levels
 - Web: **1** level
