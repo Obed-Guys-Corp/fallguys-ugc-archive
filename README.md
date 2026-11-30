@@ -13,20 +13,20 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~224,728**
+- Total indexed levels: **~224,730**
 - Size: **~17.7 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **167,909** levels
-- GAMEMODE_SURVIVAL: **32,173** levels
+- GAMEMODE_SURVIVAL: **32,175** levels
 - GAMEMODE_POINTS: **23,508** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
 - THEME_VANILLA: **179,267** levels
-- THEME_RETRO: **44,322** levels
+- THEME_RETRO: **44,324** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **160,155** levels
+- None: **160,157** levels
 - Hard: **18,060** levels
 - Parkour: **17,742** levels
 - Art: **13,263** levels
@@ -40,10 +40,10 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Puzzle: **3,229** levels
 - Co-op: **2,963** levels
 ### Platforms
-- switch: **59,645** levels
+- switch: **59,646** levels
 - ps5: **52,851** levels
 - ps4: **36,839** levels
-- pc_egs: **35,064** levels
+- pc_egs: **35,065** levels
 - xsx: **19,998** levels
 - xb1: **7,900** levels
 - pc_steam: **6,249** levels
@@ -59,7 +59,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Final Fall: **9,498** levels
 - Tentacle Tantrum: **9,079** levels
 - Falling Stars (Chugu Bam Bam): **7,594** levels
-- Bean Thieves: **7,474** levels
+- Bean Thieves: **7,475** levels
 - Yatta Yatta: **6,340** levels
 - Random: **5,219** levels
 - Scubabeans: **5,167** levels
@@ -77,7 +77,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Temple Tumble: **3,844** levels
 - Survive The Fall: **3,675** levels
 - Fall for the Queen Bean: **3,482** levels
-- Future Utobeania: **2,938** levels
+- Future Utobeania: **2,939** levels
 - Rumbling Waterfall: **2,913** levels
 - Crown Stack Overflow: **2,660** levels
 - Satellite Scramble: **2,567** levels
@@ -92,7 +92,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Virtual Beanity: **1,475** levels
 ### Versions
 - 21.3.0: **24,894** levels
-- 21.3.1: **17,031** levels
+- 21.3.1: **17,033** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -134,7 +134,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,448** levels
-- Explore: **10,646** levels
+- Explore: **10,648** levels
 - Discord: **3,628** levels
 - BotLookup: **5** levels
 - Web: **1** level
