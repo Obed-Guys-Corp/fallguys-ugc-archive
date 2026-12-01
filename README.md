@@ -13,20 +13,20 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~224,868**
+- Total indexed levels: **~224,870**
 - Size: **~17.7 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **168,010** levels
-- GAMEMODE_SURVIVAL: **32,196** levels
+- GAMEMODE_SURVIVAL: **32,198** levels
 - GAMEMODE_POINTS: **23,524** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **179,381** levels
-- THEME_RETRO: **44,348** levels
+- THEME_VANILLA: **179,382** levels
+- THEME_RETRO: **44,349** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **160,242** levels
+- None: **160,244** levels
 - Hard: **18,078** levels
 - Parkour: **17,754** levels
 - Art: **13,275** levels
@@ -43,7 +43,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - switch: **59,701** levels
 - ps5: **52,884** levels
 - ps4: **36,854** levels
-- pc_egs: **35,086** levels
+- pc_egs: **35,088** levels
 - xsx: **20,004** levels
 - xb1: **7,906** levels
 - pc_steam: **6,251** levels
@@ -81,8 +81,8 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Rumbling Waterfall: **2,915** levels
 - Crown Stack Overflow: **2,661** levels
 - Satellite Scramble: **2,568** levels
-- Winter Fallympics: **2,472** levels
-- Grand Festifall: **2,368** levels
+- Winter Fallympics: **2,473** levels
+- Grand Festifall: **2,369** levels
 - Of Fables And Falling: **2,315** levels
 - Sunken Seacrets: **2,253** levels
 - Beanary Computing: **2,223** levels
@@ -92,7 +92,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Virtual Beanity: **1,476** levels
 ### Versions
 - 21.3.0: **24,894** levels
-- 21.3.1: **17,171** levels
+- 21.3.1: **17,173** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -134,7 +134,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,428** levels
-- Explore: **10,806** levels
+- Explore: **10,808** levels
 - Discord: **3,628** levels
 - BotLookup: **5** levels
 - Web: **1** level
