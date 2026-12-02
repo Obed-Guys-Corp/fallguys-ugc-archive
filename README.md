@@ -13,20 +13,20 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~224,953**
+- Total indexed levels: **~224,954**
 - Size: **~17.7 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **168,082** levels
-- GAMEMODE_SURVIVAL: **32,204** levels
+- GAMEMODE_SURVIVAL: **32,205** levels
 - GAMEMODE_POINTS: **23,529** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **179,454** levels
+- THEME_VANILLA: **179,455** levels
 - THEME_RETRO: **44,360** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **160,308** levels
+- None: **160,309** levels
 - Hard: **18,083** levels
 - Parkour: **17,760** levels
 - Art: **13,281** levels
@@ -40,7 +40,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Puzzle: **3,230** levels
 - Co-op: **2,966** levels
 ### Platforms
-- switch: **59,733** levels
+- switch: **59,734** levels
 - ps5: **52,903** levels
 - ps4: **36,863** levels
 - pc_egs: **35,100** levels
@@ -62,7 +62,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Bean Thieves: **7,486** levels
 - Yatta Yatta: **6,343** levels
 - Random: **5,219** levels
-- Scubabeans: **5,172** levels
+- Scubabeans: **5,173** levels
 - Beans of the Round Table: **5,152** levels
 - Chill Your Beans: **4,894** levels
 - Long Wall: **4,641** levels
@@ -92,7 +92,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Virtual Beanity: **1,476** levels
 ### Versions
 - 21.3.0: **24,894** levels
-- 21.3.1: **17,256** levels
+- 21.3.1: **17,257** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -134,7 +134,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,409** levels
-- Explore: **10,910** levels
+- Explore: **10,911** levels
 - Discord: **3,628** levels
 - BotLookup: **5** levels
 - Web: **1** level
