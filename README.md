@@ -13,40 +13,40 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~224,932**
+- Total indexed levels: **~224,952**
 - Size: **~17.7 GB**
 ### Gamemodes
-- GAMEMODE_GAUNTLET: **168,068** levels
-- GAMEMODE_SURVIVAL: **32,198** levels
-- GAMEMODE_POINTS: **23,528** levels
+- GAMEMODE_GAUNTLET: **168,082** levels
+- GAMEMODE_SURVIVAL: **32,203** levels
+- GAMEMODE_POINTS: **23,529** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **179,434** levels
+- THEME_VANILLA: **179,454** levels
 - THEME_RETRO: **44,359** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **160,294** levels
-- Hard: **18,082** levels
-- Parkour: **17,757** levels
-- Art: **13,280** levels
-- Chill: **13,091** levels
-- Quick: **12,196** levels
-- Hangout: **11,438** levels
+- None: **160,307** levels
+- Hard: **18,083** levels
+- Parkour: **17,760** levels
+- Art: **13,281** levels
+- Chill: **13,093** levels
+- Quick: **12,199** levels
+- Hangout: **11,439** levels
 - Long: **8,021** levels
-- Practice: **6,047** levels
+- Practice: **6,048** levels
 - falljam: **6,032** levels
 - Prank: **4,565** levels
 - Puzzle: **3,230** levels
 - Co-op: **2,966** levels
 ### Platforms
-- switch: **59,721** levels
-- ps5: **52,900** levels
-- ps4: **36,861** levels
-- pc_egs: **35,097** levels
+- switch: **59,733** levels
+- ps5: **52,903** levels
+- ps4: **36,863** levels
+- pc_egs: **35,099** levels
 - xsx: **20,012** levels
 - xb1: **7,907** levels
-- pc_steam: **6,252** levels
+- pc_steam: **6,253** levels
 - win: **6,170** levels
 - android_ega: **4** levels
 - ios_ega: **3** levels
@@ -54,34 +54,34 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - android: **1** level
 - ports3_1: **1** level
 ### Music
-- Fall 'n' Roll: **66,763** levels
+- Fall 'n' Roll: **66,771** levels
 - Digifal Guys: **17,717** levels
-- Final Fall: **9,507** levels
+- Final Fall: **9,509** levels
 - Tentacle Tantrum: **9,091** levels
 - Falling Stars (Chugu Bam Bam): **7,609** levels
-- Bean Thieves: **7,485** levels
+- Bean Thieves: **7,486** levels
 - Yatta Yatta: **6,343** levels
 - Random: **5,219** levels
-- Scubabeans: **5,170** levels
-- Beans of the Round Table: **5,151** levels
+- Scubabeans: **5,172** levels
+- Beans of the Round Table: **5,152** levels
 - Chill Your Beans: **4,894** levels
 - Long Wall: **4,641** levels
-- Clumsy Shuffle: **4,578** levels
-- Falloween: **4,564** levels
+- Clumsy Shuffle: **4,579** levels
+- Falloween: **4,565** levels
 - Orbital Tumbling: **4,518** levels
 - Falling (in Love) on the Dancefloor: **4,415** levels
 - Fall For The Team: **4,375** levels
 - DnB (Drum & Beans): **4,336** levels
-- Carousel Stumble: **4,179** levels
+- Carousel Stumble: **4,180** levels
 - Chimney Bean Bebop: **3,932** levels
-- Temple Tumble: **3,844** levels
+- Temple Tumble: **3,845** levels
 - Survive The Fall: **3,680** levels
 - Fall for the Queen Bean: **3,484** levels
 - Future Utobeania: **2,942** levels
 - Rumbling Waterfall: **2,917** levels
 - Crown Stack Overflow: **2,661** levels
-- Satellite Scramble: **2,569** levels
-- Winter Fallympics: **2,474** levels
+- Satellite Scramble: **2,570** levels
+- Winter Fallympics: **2,475** levels
 - Grand Festifall: **2,369** levels
 - Of Fables And Falling: **2,316** levels
 - Sunken Seacrets: **2,253** levels
@@ -92,7 +92,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Virtual Beanity: **1,476** levels
 ### Versions
 - 21.3.0: **24,894** levels
-- 21.3.1: **17,235** levels
+- 21.3.1: **17,255** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -134,7 +134,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,409** levels
-- Explore: **10,889** levels
+- Explore: **10,909** levels
 - Discord: **3,628** levels
 - BotLookup: **5** levels
 - Web: **1** level
