@@ -13,20 +13,20 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~224,952**
+- Total indexed levels: **~224,953**
 - Size: **~17.7 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **168,082** levels
-- GAMEMODE_SURVIVAL: **32,203** levels
+- GAMEMODE_SURVIVAL: **32,204** levels
 - GAMEMODE_POINTS: **23,529** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
 - THEME_VANILLA: **179,454** levels
-- THEME_RETRO: **44,359** levels
+- THEME_RETRO: **44,360** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **160,307** levels
+- None: **160,308** levels
 - Hard: **18,083** levels
 - Parkour: **17,760** levels
 - Art: **13,281** levels
@@ -43,7 +43,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - switch: **59,733** levels
 - ps5: **52,903** levels
 - ps4: **36,863** levels
-- pc_egs: **35,099** levels
+- pc_egs: **35,100** levels
 - xsx: **20,012** levels
 - xb1: **7,907** levels
 - pc_steam: **6,253** levels
@@ -71,7 +71,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Orbital Tumbling: **4,518** levels
 - Falling (in Love) on the Dancefloor: **4,415** levels
 - Fall For The Team: **4,375** levels
-- DnB (Drum & Beans): **4,336** levels
+- DnB (Drum & Beans): **4,337** levels
 - Carousel Stumble: **4,180** levels
 - Chimney Bean Bebop: **3,932** levels
 - Temple Tumble: **3,845** levels
@@ -92,7 +92,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Virtual Beanity: **1,476** levels
 ### Versions
 - 21.3.0: **24,894** levels
-- 21.3.1: **17,255** levels
+- 21.3.1: **17,256** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -134,7 +134,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,409** levels
-- Explore: **10,909** levels
+- Explore: **10,910** levels
 - Discord: **3,628** levels
 - BotLookup: **5** levels
 - Web: **1** level
