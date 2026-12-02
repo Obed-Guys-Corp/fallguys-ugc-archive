@@ -13,20 +13,20 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~224,988**
+- Total indexed levels: **~224,989**
 - Size: **~17.7 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **168,113** levels
-- GAMEMODE_SURVIVAL: **32,207** levels
+- GAMEMODE_SURVIVAL: **32,208** levels
 - GAMEMODE_POINTS: **23,530** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **179,480** levels
+- THEME_VANILLA: **179,481** levels
 - THEME_RETRO: **44,369** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **160,328** levels
+- None: **160,329** levels
 - Hard: **18,087** levels
 - Parkour: **17,765** levels
 - Art: **13,285** levels
@@ -46,7 +46,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - pc_egs: **35,106** levels
 - xsx: **20,012** levels
 - xb1: **7,909** levels
-- pc_steam: **6,253** levels
+- pc_steam: **6,254** levels
 - win: **6,170** levels
 - android_ega: **4** levels
 - ios_ega: **3** levels
@@ -67,7 +67,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Chill Your Beans: **4,894** levels
 - Long Wall: **4,641** levels
 - Clumsy Shuffle: **4,579** levels
-- Falloween: **4,565** levels
+- Falloween: **4,566** levels
 - Orbital Tumbling: **4,520** levels
 - Falling (in Love) on the Dancefloor: **4,415** levels
 - Fall For The Team: **4,378** levels
@@ -92,7 +92,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Virtual Beanity: **1,476** levels
 ### Versions
 - 21.3.0: **24,894** levels
-- 21.3.1: **17,291** levels
+- 21.3.1: **17,292** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -134,7 +134,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,403** levels
-- Explore: **10,950** levels
+- Explore: **10,951** levels
 - Discord: **3,628** levels
 - BotLookup: **5** levels
 - Web: **2** levels
