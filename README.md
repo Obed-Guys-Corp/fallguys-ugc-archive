@@ -13,20 +13,20 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~225,124**
+- Total indexed levels: **~225,125**
 - Size: **~17.8 GB**
 ### Gamemodes
-- GAMEMODE_GAUNTLET: **168,220** levels
+- GAMEMODE_GAUNTLET: **168,221** levels
 - GAMEMODE_SURVIVAL: **32,220** levels
 - GAMEMODE_POINTS: **23,546** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **179,591** levels
+- THEME_VANILLA: **179,592** levels
 - THEME_RETRO: **44,394** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **160,427** levels
+- None: **160,428** levels
 - Hard: **18,099** levels
 - Parkour: **17,768** levels
 - Art: **13,296** levels
@@ -44,7 +44,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - ps5: **52,947** levels
 - ps4: **36,882** levels
 - pc_egs: **35,135** levels
-- xsx: **20,019** levels
+- xsx: **20,020** levels
 - xb1: **7,915** levels
 - pc_steam: **6,254** levels
 - win: **6,170** levels
@@ -70,7 +70,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Falloween: **4,567** levels
 - Orbital Tumbling: **4,522** levels
 - Falling (in Love) on the Dancefloor: **4,421** levels
-- Fall For The Team: **4,383** levels
+- Fall For The Team: **4,384** levels
 - DnB (Drum & Beans): **4,337** levels
 - Carousel Stumble: **4,183** levels
 - Chimney Bean Bebop: **3,938** levels
@@ -92,7 +92,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Virtual Beanity: **1,477** levels
 ### Versions
 - 21.3.0: **24,894** levels
-- 21.3.1: **17,427** levels
+- 21.3.1: **17,428** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -137,7 +137,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Explore: **11,102** levels
 - Discord: **3,628** levels
 - BotLookup: **5** levels
-- Web: **2** levels
+- Web: **3** levels
 <!-- stats end -->
 
 ## Special thanks 
