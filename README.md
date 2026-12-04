@@ -13,21 +13,21 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~225,242**
+- Total indexed levels: **~225,244**
 - Size: **~17.8 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **168,310** levels
-- GAMEMODE_SURVIVAL: **32,236** levels
+- GAMEMODE_SURVIVAL: **32,238** levels
 - GAMEMODE_POINTS: **23,558** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **179,689** levels
+- THEME_VANILLA: **179,691** levels
 - THEME_RETRO: **44,414** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
 - None: **160,502** levels
-- Hard: **18,107** levels
+- Hard: **18,108** levels
 - Parkour: **17,777** levels
 - Art: **13,304** levels
 - Chill: **13,118** levels
@@ -36,12 +36,12 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Long: **8,033** levels
 - Practice: **6,056** levels
 - falljam: **6,043** levels
-- Prank: **4,573** levels
+- Prank: **4,575** levels
 - Puzzle: **3,236** levels
 - Co-op: **2,973** levels
 ### Platforms
-- switch: **59,845** levels
-- ps5: **52,968** levels
+- switch: **59,846** levels
+- ps5: **52,969** levels
 - ps4: **36,895** levels
 - pc_egs: **35,152** levels
 - xsx: **20,025** levels
@@ -55,7 +55,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - ports3_1: **1** level
 ### Music
 - Fall 'n' Roll: **66,845** levels
-- Digifal Guys: **17,740** levels
+- Digifal Guys: **17,741** levels
 - Final Fall: **9,519** levels
 - Tentacle Tantrum: **9,102** levels
 - Falling Stars (Chugu Bam Bam): **7,623** levels
@@ -76,7 +76,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Chimney Bean Bebop: **3,944** levels
 - Temple Tumble: **3,846** levels
 - Survive The Fall: **3,685** levels
-- Fall for the Queen Bean: **3,491** levels
+- Fall for the Queen Bean: **3,492** levels
 - Future Utobeania: **2,947** levels
 - Rumbling Waterfall: **2,923** levels
 - Crown Stack Overflow: **2,664** levels
@@ -92,7 +92,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Virtual Beanity: **1,477** levels
 ### Versions
 - 21.3.0: **24,894** levels
-- 21.3.1: **17,545** levels
+- 21.3.1: **17,547** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -134,7 +134,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,378** levels
-- Explore: **11,228** levels
+- Explore: **11,230** levels
 - Discord: **3,628** levels
 - BotLookup: **5** levels
 - Web: **3** levels
