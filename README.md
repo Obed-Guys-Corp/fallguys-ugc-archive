@@ -13,20 +13,20 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~225,383**
+- Total indexed levels: **~225,384**
 - Size: **~17.8 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **168,421** levels
-- GAMEMODE_SURVIVAL: **32,247** levels
+- GAMEMODE_SURVIVAL: **32,248** levels
 - GAMEMODE_POINTS: **23,577** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **179,811** levels
+- THEME_VANILLA: **179,812** levels
 - THEME_RETRO: **44,433** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **160,596** levels
+- None: **160,597** levels
 - Hard: **18,121** levels
 - Parkour: **17,784** levels
 - Art: **13,313** levels
@@ -41,7 +41,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Co-op: **2,976** levels
 ### Platforms
 - switch: **59,904** levels
-- ps5: **52,994** levels
+- ps5: **52,995** levels
 - ps4: **36,916** levels
 - pc_egs: **35,172** levels
 - xsx: **20,033** levels
@@ -54,7 +54,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - android: **1** level
 - ports3_1: **1** level
 ### Music
-- Fall 'n' Roll: **66,883** levels
+- Fall 'n' Roll: **66,884** levels
 - Digifal Guys: **17,749** levels
 - Final Fall: **9,522** levels
 - Tentacle Tantrum: **9,106** levels
@@ -92,7 +92,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Virtual Beanity: **1,478** levels
 ### Versions
 - 21.3.0: **24,894** levels
-- 21.3.1: **17,686** levels
+- 21.3.1: **17,687** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -134,7 +134,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,364** levels
-- Explore: **11,383** levels
+- Explore: **11,384** levels
 - Discord: **3,628** levels
 - BotLookup: **5** levels
 - Web: **3** levels
