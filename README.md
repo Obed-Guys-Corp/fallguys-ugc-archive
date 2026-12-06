@@ -13,22 +13,22 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~225,615**
+- Total indexed levels: **~225,618**
 - Size: **~17.8 GB**
 ### Gamemodes
-- GAMEMODE_GAUNTLET: **168,589** levels
-- GAMEMODE_SURVIVAL: **32,287** levels
+- GAMEMODE_GAUNTLET: **168,591** levels
+- GAMEMODE_SURVIVAL: **32,288** levels
 - GAMEMODE_POINTS: **23,601** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **180,000** levels
-- THEME_RETRO: **44,476** levels
+- THEME_VANILLA: **180,002** levels
+- THEME_RETRO: **44,477** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **160,764** levels
+- None: **160,766** levels
 - Hard: **18,142** levels
-- Parkour: **17,801** levels
+- Parkour: **17,802** levels
 - Art: **13,326** levels
 - Chill: **13,144** levels
 - Quick: **12,228** levels
@@ -41,7 +41,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Co-op: **2,976** levels
 ### Platforms
 - switch: **59,994** levels
-- ps5: **53,054** levels
+- ps5: **53,057** levels
 - ps4: **36,946** levels
 - pc_egs: **35,195** levels
 - xsx: **20,057** levels
@@ -72,10 +72,10 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Falling (in Love) on the Dancefloor: **4,437** levels
 - Fall For The Team: **4,396** levels
 - DnB (Drum & Beans): **4,341** levels
-- Carousel Stumble: **4,196** levels
+- Carousel Stumble: **4,197** levels
 - Chimney Bean Bebop: **3,953** levels
 - Temple Tumble: **3,853** levels
-- Survive The Fall: **3,690** levels
+- Survive The Fall: **3,691** levels
 - Fall for the Queen Bean: **3,499** levels
 - Future Utobeania: **2,951** levels
 - Rumbling Waterfall: **2,928** levels
@@ -86,13 +86,13 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Of Fables And Falling: **2,326** levels
 - Sunken Seacrets: **2,259** levels
 - Beanary Computing: **2,232** levels
-- Main Room Beanstep: **2,092** levels
+- Main Room Beanstep: **2,093** levels
 - Skis On Beans: **1,643** levels
 - Sir Falls-A-Lot (William Fell): **1,528** levels
 - Virtual Beanity: **1,482** levels
 ### Versions
 - 21.3.0: **24,895** levels
-- 21.3.1: **17,917** levels
+- 21.3.1: **17,920** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -133,8 +133,8 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 20.0.98: **1** level
 - 11.0.0: **1** level
 ### Sources
-- FGAnalyst: **210,352** levels
-- Explore: **11,627** levels
+- FGAnalyst: **210,351** levels
+- Explore: **11,631** levels
 - Discord: **3,628** levels
 - BotLookup: **5** levels
 - Web: **3** levels
