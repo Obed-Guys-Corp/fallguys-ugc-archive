@@ -13,20 +13,20 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~225,614**
+- Total indexed levels: **~225,615**
 - Size: **~17.8 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **168,589** levels
-- GAMEMODE_SURVIVAL: **32,286** levels
+- GAMEMODE_SURVIVAL: **32,287** levels
 - GAMEMODE_POINTS: **23,601** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **179,999** levels
+- THEME_VANILLA: **180,000** levels
 - THEME_RETRO: **44,476** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **160,763** levels
+- None: **160,764** levels
 - Hard: **18,142** levels
 - Parkour: **17,801** levels
 - Art: **13,326** levels
@@ -43,7 +43,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - switch: **59,994** levels
 - ps5: **53,054** levels
 - ps4: **36,946** levels
-- pc_egs: **35,194** levels
+- pc_egs: **35,195** levels
 - xsx: **20,057** levels
 - xb1: **7,930** levels
 - pc_steam: **6,257** levels
@@ -81,7 +81,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Rumbling Waterfall: **2,928** levels
 - Crown Stack Overflow: **2,670** levels
 - Satellite Scramble: **2,582** levels
-- Winter Fallympics: **2,505** levels
+- Winter Fallympics: **2,506** levels
 - Grand Festifall: **2,372** levels
 - Of Fables And Falling: **2,326** levels
 - Sunken Seacrets: **2,259** levels
@@ -92,7 +92,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Virtual Beanity: **1,482** levels
 ### Versions
 - 21.3.0: **24,895** levels
-- 21.3.1: **17,916** levels
+- 21.3.1: **17,917** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -134,7 +134,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,352** levels
-- Explore: **11,626** levels
+- Explore: **11,627** levels
 - Discord: **3,628** levels
 - BotLookup: **5** levels
 - Web: **3** levels
