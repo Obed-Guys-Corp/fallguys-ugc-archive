@@ -13,20 +13,20 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~225,666**
+- Total indexed levels: **~225,669**
 - Size: **~17.8 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **168,626** levels
-- GAMEMODE_SURVIVAL: **32,293** levels
+- GAMEMODE_SURVIVAL: **32,296** levels
 - GAMEMODE_POINTS: **23,609** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **180,042** levels
+- THEME_VANILLA: **180,045** levels
 - THEME_RETRO: **44,485** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **160,800** levels
+- None: **160,803** levels
 - Hard: **18,146** levels
 - Parkour: **17,805** levels
 - Art: **13,330** levels
@@ -40,9 +40,9 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Puzzle: **3,242** levels
 - Co-op: **2,977** levels
 ### Platforms
-- switch: **60,014** levels
-- ps5: **53,067** levels
-- ps4: **36,955** levels
+- switch: **60,015** levels
+- ps5: **53,068** levels
+- ps4: **36,956** levels
 - pc_egs: **35,202** levels
 - xsx: **20,059** levels
 - xb1: **7,930** levels
@@ -62,7 +62,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Bean Thieves: **7,506** levels
 - Yatta Yatta: **6,358** levels
 - Random: **5,219** levels
-- Scubabeans: **5,188** levels
+- Scubabeans: **5,189** levels
 - Beans of the Round Table: **5,171** levels
 - Chill Your Beans: **4,906** levels
 - Long Wall: **4,654** levels
@@ -77,12 +77,12 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Temple Tumble: **3,853** levels
 - Survive The Fall: **3,691** levels
 - Fall for the Queen Bean: **3,500** levels
-- Future Utobeania: **2,951** levels
+- Future Utobeania: **2,952** levels
 - Rumbling Waterfall: **2,928** levels
 - Crown Stack Overflow: **2,670** levels
 - Satellite Scramble: **2,582** levels
 - Winter Fallympics: **2,507** levels
-- Grand Festifall: **2,372** levels
+- Grand Festifall: **2,373** levels
 - Of Fables And Falling: **2,327** levels
 - Sunken Seacrets: **2,260** levels
 - Beanary Computing: **2,233** levels
@@ -92,7 +92,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Virtual Beanity: **1,482** levels
 ### Versions
 - 21.3.0: **24,895** levels
-- 21.3.1: **17,968** levels
+- 21.3.1: **17,971** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -134,7 +134,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,351** levels
-- Explore: **11,679** levels
+- Explore: **11,682** levels
 - Discord: **3,628** levels
 - BotLookup: **5** levels
 - Web: **3** levels
