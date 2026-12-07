@@ -13,26 +13,26 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~225,777**
+- Total indexed levels: **~225,778**
 - Size: **~17.8 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **168,714** levels
-- GAMEMODE_SURVIVAL: **32,302** levels
+- GAMEMODE_SURVIVAL: **32,303** levels
 - GAMEMODE_POINTS: **23,623** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **180,125** levels
+- THEME_VANILLA: **180,126** levels
 - THEME_RETRO: **44,513** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
 - None: **160,886** levels
 - Hard: **18,154** levels
-- Parkour: **17,812** levels
+- Parkour: **17,813** levels
 - Art: **13,338** levels
 - Chill: **13,154** levels
 - Quick: **12,232** levels
-- Hangout: **11,495** levels
+- Hangout: **11,496** levels
 - Long: **8,060** levels
 - Practice: **6,070** levels
 - falljam: **6,052** levels
@@ -40,7 +40,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Puzzle: **3,244** levels
 - Co-op: **2,977** levels
 ### Platforms
-- switch: **60,047** levels
+- switch: **60,048** levels
 - ps5: **53,095** levels
 - ps4: **36,967** levels
 - pc_egs: **35,221** levels
@@ -64,7 +64,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Random: **5,219** levels
 - Scubabeans: **5,191** levels
 - Beans of the Round Table: **5,173** levels
-- Chill Your Beans: **4,908** levels
+- Chill Your Beans: **4,909** levels
 - Long Wall: **4,656** levels
 - Clumsy Shuffle: **4,595** levels
 - Falloween: **4,580** levels
@@ -92,7 +92,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Virtual Beanity: **1,483** levels
 ### Versions
 - 21.3.0: **24,895** levels
-- 21.3.1: **18,079** levels
+- 21.3.1: **18,080** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -134,7 +134,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,340** levels
-- Explore: **11,801** levels
+- Explore: **11,802** levels
 - Discord: **3,628** levels
 - BotLookup: **5** levels
 - Web: **3** levels
