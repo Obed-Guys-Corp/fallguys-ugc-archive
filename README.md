@@ -13,20 +13,20 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~225,799**
+- Total indexed levels: **~225,805**
 - Size: **~17.8 GB**
 ### Gamemodes
-- GAMEMODE_GAUNTLET: **168,733** levels
+- GAMEMODE_GAUNTLET: **168,739** levels
 - GAMEMODE_SURVIVAL: **32,304** levels
 - GAMEMODE_POINTS: **23,624** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **180,140** levels
+- THEME_VANILLA: **180,146** levels
 - THEME_RETRO: **44,520** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **160,899** levels
+- None: **160,905** levels
 - Hard: **18,154** levels
 - Parkour: **17,818** levels
 - Art: **13,341** levels
@@ -40,9 +40,9 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Puzzle: **3,244** levels
 - Co-op: **2,978** levels
 ### Platforms
-- switch: **60,055** levels
-- ps5: **53,099** levels
-- ps4: **36,972** levels
+- switch: **60,057** levels
+- ps5: **53,102** levels
+- ps4: **36,973** levels
 - pc_egs: **35,223** levels
 - xsx: **20,076** levels
 - xb1: **7,935** levels
@@ -54,12 +54,12 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - android: **1** level
 - ports3_1: **1** level
 ### Music
-- Fall 'n' Roll: **66,988** levels
+- Fall 'n' Roll: **66,992** levels
 - Digifal Guys: **17,780** levels
 - Final Fall: **9,532** levels
 - Tentacle Tantrum: **9,123** levels
 - Falling Stars (Chugu Bam Bam): **7,644** levels
-- Bean Thieves: **7,510** levels
+- Bean Thieves: **7,511** levels
 - Yatta Yatta: **6,361** levels
 - Random: **5,219** levels
 - Scubabeans: **5,191** levels
@@ -76,7 +76,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Chimney Bean Bebop: **3,960** levels
 - Temple Tumble: **3,856** levels
 - Survive The Fall: **3,693** levels
-- Fall for the Queen Bean: **3,506** levels
+- Fall for the Queen Bean: **3,507** levels
 - Future Utobeania: **2,953** levels
 - Rumbling Waterfall: **2,931** levels
 - Crown Stack Overflow: **2,670** levels
@@ -92,7 +92,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Virtual Beanity: **1,483** levels
 ### Versions
 - 21.3.0: **24,895** levels
-- 21.3.1: **18,101** levels
+- 21.3.1: **18,107** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -134,7 +134,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,337** levels
-- Explore: **11,826** levels
+- Explore: **11,832** levels
 - Discord: **3,628** levels
 - BotLookup: **5** levels
 - Web: **3** levels
