@@ -13,37 +13,37 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~225,938**
+- Total indexed levels: **~225,941**
 - Size: **~17.8 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **168,852** levels
-- GAMEMODE_SURVIVAL: **32,311** levels
+- GAMEMODE_SURVIVAL: **32,314** levels
 - GAMEMODE_POINTS: **23,637** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **180,250** levels
+- THEME_VANILLA: **180,253** levels
 - THEME_RETRO: **44,549** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
 - None: **161,008** levels
-- Hard: **18,157** levels
+- Hard: **18,158** levels
 - Parkour: **17,826** levels
-- Art: **13,348** levels
+- Art: **13,350** levels
 - Chill: **13,166** levels
 - Quick: **12,238** levels
 - Hangout: **11,511** levels
 - Long: **8,061** levels
 - Practice: **6,071** levels
-- falljam: **6,054** levels
-- Prank: **4,591** levels
+- falljam: **6,055** levels
+- Prank: **4,592** levels
 - Puzzle: **3,245** levels
 - Co-op: **2,979** levels
 ### Platforms
 - switch: **60,101** levels
 - ps5: **53,132** levels
-- ps4: **37,001** levels
-- pc_egs: **35,245** levels
+- ps4: **37,003** levels
+- pc_egs: **35,246** levels
 - xsx: **20,083** levels
 - xb1: **7,936** levels
 - pc_steam: **6,258** levels
@@ -62,8 +62,8 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Bean Thieves: **7,515** levels
 - Yatta Yatta: **6,365** levels
 - Random: **5,219** levels
-- Scubabeans: **5,196** levels
-- Beans of the Round Table: **5,179** levels
+- Scubabeans: **5,197** levels
+- Beans of the Round Table: **5,180** levels
 - Chill Your Beans: **4,910** levels
 - Long Wall: **4,661** levels
 - Clumsy Shuffle: **4,599** levels
@@ -88,11 +88,11 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Beanary Computing: **2,238** levels
 - Main Room Beanstep: **2,095** levels
 - Skis On Beans: **1,645** levels
-- Sir Falls-A-Lot (William Fell): **1,530** levels
+- Sir Falls-A-Lot (William Fell): **1,531** levels
 - Virtual Beanity: **1,483** levels
 ### Versions
 - 21.3.0: **24,895** levels
-- 21.3.1: **18,240** levels
+- 21.3.1: **18,243** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -134,7 +134,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,314** levels
-- Explore: **11,988** levels
+- Explore: **11,991** levels
 - Discord: **3,628** levels
 - BotLookup: **5** levels
 - Web: **3** levels
