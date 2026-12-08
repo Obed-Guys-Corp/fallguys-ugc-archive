@@ -13,20 +13,20 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~225,941**
+- Total indexed levels: **~225,942**
 - Size: **~17.8 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **168,852** levels
-- GAMEMODE_SURVIVAL: **32,314** levels
+- GAMEMODE_SURVIVAL: **32,315** levels
 - GAMEMODE_POINTS: **23,637** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
 - THEME_VANILLA: **180,253** levels
-- THEME_RETRO: **44,549** levels
+- THEME_RETRO: **44,550** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **161,008** levels
+- None: **161,009** levels
 - Hard: **18,158** levels
 - Parkour: **17,826** levels
 - Art: **13,350** levels
@@ -40,7 +40,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Puzzle: **3,245** levels
 - Co-op: **2,979** levels
 ### Platforms
-- switch: **60,101** levels
+- switch: **60,102** levels
 - ps5: **53,132** levels
 - ps4: **37,003** levels
 - pc_egs: **35,246** levels
@@ -54,7 +54,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - android: **1** level
 - ports3_1: **1** level
 ### Music
-- Fall 'n' Roll: **67,033** levels
+- Fall 'n' Roll: **67,034** levels
 - Digifal Guys: **17,791** levels
 - Final Fall: **9,536** levels
 - Tentacle Tantrum: **9,129** levels
@@ -92,7 +92,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Virtual Beanity: **1,483** levels
 ### Versions
 - 21.3.0: **24,895** levels
-- 21.3.1: **18,243** levels
+- 21.3.1: **18,244** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -134,7 +134,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,314** levels
-- Explore: **11,991** levels
+- Explore: **11,992** levels
 - Discord: **3,628** levels
 - BotLookup: **5** levels
 - Web: **3** levels
