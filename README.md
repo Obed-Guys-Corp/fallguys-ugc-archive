@@ -13,26 +13,26 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~226,032**
+- Total indexed levels: **~226,034**
 - Size: **~17.8 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **168,925** levels
-- GAMEMODE_SURVIVAL: **32,326** levels
+- GAMEMODE_SURVIVAL: **32,328** levels
 - GAMEMODE_POINTS: **23,643** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **180,325** levels
+- THEME_VANILLA: **180,327** levels
 - THEME_RETRO: **44,568** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **161,074** levels
+- None: **161,075** levels
 - Hard: **18,167** levels
 - Parkour: **17,833** levels
 - Art: **13,358** levels
 - Chill: **13,167** levels
 - Quick: **12,244** levels
-- Hangout: **11,515** levels
+- Hangout: **11,516** levels
 - Long: **8,064** levels
 - Practice: **6,074** levels
 - falljam: **6,056** levels
@@ -40,10 +40,10 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Puzzle: **3,247** levels
 - Co-op: **2,980** levels
 ### Platforms
-- switch: **60,130** levels
+- switch: **60,131** levels
 - ps5: **53,150** levels
 - ps4: **37,025** levels
-- pc_egs: **35,262** levels
+- pc_egs: **35,263** levels
 - xsx: **20,087** levels
 - xb1: **7,937** levels
 - pc_steam: **6,259** levels
@@ -83,7 +83,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Satellite Scramble: **2,585** levels
 - Winter Fallympics: **2,516** levels
 - Grand Festifall: **2,376** levels
-- Of Fables And Falling: **2,329** levels
+- Of Fables And Falling: **2,331** levels
 - Sunken Seacrets: **2,264** levels
 - Beanary Computing: **2,239** levels
 - Main Room Beanstep: **2,095** levels
@@ -92,7 +92,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Virtual Beanity: **1,483** levels
 ### Versions
 - 21.3.0: **24,895** levels
-- 21.3.1: **18,333** levels
+- 21.3.1: **18,335** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -135,7 +135,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,298** levels
-- Explore: **12,098** levels
+- Explore: **12,100** levels
 - Discord: **3,628** levels
 - BotLookup: **5** levels
 - Web: **3** levels
