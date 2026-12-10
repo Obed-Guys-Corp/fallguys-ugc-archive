@@ -13,20 +13,20 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~226,189**
+- Total indexed levels: **~226,190**
 - Size: **~17.9 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **169,042** levels
-- GAMEMODE_SURVIVAL: **32,345** levels
+- GAMEMODE_SURVIVAL: **32,346** levels
 - GAMEMODE_POINTS: **23,664** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **180,461** levels
+- THEME_VANILLA: **180,462** levels
 - THEME_RETRO: **44,589** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **161,178** levels
+- None: **161,179** levels
 - Hard: **18,180** levels
 - Parkour: **17,843** levels
 - Art: **13,376** levels
@@ -41,7 +41,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Co-op: **2,981** levels
 ### Platforms
 - switch: **60,189** levels
-- ps5: **53,191** levels
+- ps5: **53,192** levels
 - ps4: **37,047** levels
 - pc_egs: **35,288** levels
 - xsx: **20,091** levels
@@ -64,7 +64,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Random: **5,219** levels
 - Scubabeans: **5,201** levels
 - Beans of the Round Table: **5,183** levels
-- Chill Your Beans: **4,914** levels
+- Chill Your Beans: **4,915** levels
 - Long Wall: **4,666** levels
 - Clumsy Shuffle: **4,604** levels
 - Falloween: **4,585** levels
@@ -92,7 +92,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Virtual Beanity: **1,487** levels
 ### Versions
 - 21.3.0: **24,895** levels
-- 21.3.1: **18,411** levels
+- 21.3.1: **18,412** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -135,7 +135,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,273** levels
-- Explore: **12,281** levels
+- Explore: **12,282** levels
 - Discord: **3,628** levels
 - BotLookup: **4** levels
 - Web: **3** levels
