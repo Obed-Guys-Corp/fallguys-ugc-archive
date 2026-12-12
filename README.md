@@ -13,20 +13,20 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~226,428**
+- Total indexed levels: **~226,429**
 - Size: **~17.9 GB**
 ### Gamemodes
-- GAMEMODE_GAUNTLET: **169,229** levels
+- GAMEMODE_GAUNTLET: **169,230** levels
 - GAMEMODE_SURVIVAL: **32,373** levels
 - GAMEMODE_POINTS: **23,688** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **180,642** levels
+- THEME_VANILLA: **180,643** levels
 - THEME_RETRO: **44,647** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **161,346** levels
+- None: **161,347** levels
 - Hard: **18,191** levels
 - Parkour: **17,857** levels
 - Art: **13,399** levels
@@ -41,7 +41,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Co-op: **2,984** levels
 ### Platforms
 - switch: **60,271** levels
-- ps5: **53,248** levels
+- ps5: **53,249** levels
 - ps4: **37,079** levels
 - pc_egs: **35,322** levels
 - xsx: **20,112** levels
@@ -62,7 +62,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Bean Thieves: **7,533** levels
 - Yatta Yatta: **6,373** levels
 - Random: **5,219** levels
-- Scubabeans: **5,205** levels
+- Scubabeans: **5,206** levels
 - Beans of the Round Table: **5,189** levels
 - Chill Your Beans: **4,922** levels
 - Long Wall: **4,669** levels
@@ -92,7 +92,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Virtual Beanity: **1,489** levels
 ### Versions
 - 21.3.0: **24,895** levels
-- 21.3.1: **18,483** levels
+- 21.3.1: **18,484** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -137,7 +137,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - FGAnalyst: **210,249** levels
 - Explore: **12,544** levels
 - Discord: **3,628** levels
-- BotLookup: **4** levels
+- BotLookup: **5** levels
 - Web: **3** levels
 <!-- stats end -->
 
