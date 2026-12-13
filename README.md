@@ -13,25 +13,25 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~226,520**
+- Total indexed levels: **~226,523**
 - Size: **~17.9 GB**
 ### Gamemodes
-- GAMEMODE_GAUNTLET: **169,305** levels
+- GAMEMODE_GAUNTLET: **169,308** levels
 - GAMEMODE_SURVIVAL: **32,381** levels
 - GAMEMODE_POINTS: **23,696** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **180,715** levels
-- THEME_RETRO: **44,666** levels
+- THEME_VANILLA: **180,717** levels
+- THEME_RETRO: **44,667** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **161,407** levels
+- None: **161,409** levels
 - Hard: **18,201** levels
-- Parkour: **17,863** levels
+- Parkour: **17,864** levels
 - Art: **13,405** levels
 - Chill: **13,208** levels
-- Quick: **12,278** levels
+- Quick: **12,279** levels
 - Hangout: **11,559** levels
 - Long: **8,081** levels
 - Practice: **6,087** levels
@@ -40,12 +40,12 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Puzzle: **3,251** levels
 - Co-op: **2,984** levels
 ### Platforms
-- switch: **60,308** levels
+- switch: **60,309** levels
 - ps5: **53,267** levels
-- ps4: **37,092** levels
+- ps4: **37,093** levels
 - pc_egs: **35,334** levels
 - xsx: **20,116** levels
-- xb1: **7,953** levels
+- xb1: **7,954** levels
 - pc_steam: **6,266** levels
 - win: **6,172** levels
 - android_ega: **4** levels
@@ -54,11 +54,11 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - android: **1** level
 - ports3_1: **1** level
 ### Music
-- Fall 'n' Roll: **67,207** levels
+- Fall 'n' Roll: **67,208** levels
 - Digifal Guys: **17,835** levels
 - Final Fall: **9,561** levels
-- Tentacle Tantrum: **9,149** levels
-- Falling Stars (Chugu Bam Bam): **7,668** levels
+- Tentacle Tantrum: **9,150** levels
+- Falling Stars (Chugu Bam Bam): **7,669** levels
 - Bean Thieves: **7,536** levels
 - Yatta Yatta: **6,376** levels
 - Random: **5,219** levels
@@ -92,7 +92,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Virtual Beanity: **1,490** levels
 ### Versions
 - 21.3.0: **24,895** levels
-- 21.3.1: **18,507** levels
+- 21.3.1: **18,508** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -124,7 +124,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 10.5.0: **549** levels
 - 10.7.0: **484** levels
 - 10.6.0: **317** levels
-- 21.3.3: **313** levels
+- 21.3.3: **315** levels
 - 10.4.2: **252** levels
 - 10.6.1: **157** levels
 - 10.2.0: **110** levels
@@ -134,8 +134,8 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 20.0.98: **1** level
 - 11.0.0: **1** level
 ### Sources
-- FGAnalyst: **210,237** levels
-- Explore: **12,640** levels
+- FGAnalyst: **210,236** levels
+- Explore: **12,644** levels
 - Discord: **3,628** levels
 - BotLookup: **12** levels
 - Web: **3** levels
