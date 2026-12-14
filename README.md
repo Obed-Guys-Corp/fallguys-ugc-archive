@@ -13,35 +13,35 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~226,802**
+- Total indexed levels: **~226,805**
 - Size: **~17.9 GB**
 ### Gamemodes
-- GAMEMODE_GAUNTLET: **169,532** levels
+- GAMEMODE_GAUNTLET: **169,535** levels
 - GAMEMODE_SURVIVAL: **32,407** levels
 - GAMEMODE_POINTS: **23,725** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **180,941** levels
-- THEME_RETRO: **44,722** levels
+- THEME_VANILLA: **180,943** levels
+- THEME_RETRO: **44,723** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **161,590** levels
+- None: **161,591** levels
 - Hard: **18,229** levels
-- Parkour: **17,887** levels
+- Parkour: **17,888** levels
 - Art: **13,429** levels
-- Chill: **13,231** levels
+- Chill: **13,232** levels
 - Quick: **12,301** levels
 - Hangout: **11,585** levels
 - Long: **8,091** levels
-- Practice: **6,092** levels
+- Practice: **6,093** levels
 - falljam: **6,074** levels
 - Prank: **4,611** levels
 - Puzzle: **3,255** levels
 - Co-op: **2,989** levels
 ### Platforms
-- switch: **60,433** levels
-- ps5: **53,330** levels
+- switch: **60,434** levels
+- ps5: **53,332** levels
 - ps4: **37,135** levels
 - pc_egs: **35,363** levels
 - xsx: **20,126** levels
@@ -54,7 +54,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - android: **1** level
 - ports3_1: **1** level
 ### Music
-- Fall 'n' Roll: **67,273** levels
+- Fall 'n' Roll: **67,275** levels
 - Digifal Guys: **17,855** levels
 - Final Fall: **9,572** levels
 - Tentacle Tantrum: **9,166** levels
@@ -78,7 +78,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Survive The Fall: **3,714** levels
 - Fall for the Queen Bean: **3,519** levels
 - Future Utobeania: **2,962** levels
-- Rumbling Waterfall: **2,943** levels
+- Rumbling Waterfall: **2,944** levels
 - Crown Stack Overflow: **2,681** levels
 - Satellite Scramble: **2,592** levels
 - Winter Fallympics: **2,548** levels
@@ -120,7 +120,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 10.4.0: **659** levels
 - 10.1.0: **595** levels
 - 10.6.2: **586** levels
-- 21.3.3: **561** levels
+- 21.3.3: **564** levels
 - 10.7.1: **550** levels
 - 10.5.0: **549** levels
 - 10.7.0: **484** levels
@@ -134,8 +134,8 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 20.0.98: **1** level
 - 11.0.0: **1** level
 ### Sources
-- FGAnalyst: **210,220** levels
-- Explore: **12,938** levels
+- FGAnalyst: **210,210** levels
+- Explore: **12,951** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
