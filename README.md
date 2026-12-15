@@ -13,35 +13,35 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~226,981**
+- Total indexed levels: **~226,983**
 - Size: **~18.0 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **169,661** levels
-- GAMEMODE_SURVIVAL: **32,429** levels
+- GAMEMODE_SURVIVAL: **32,431** levels
 - GAMEMODE_POINTS: **23,753** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **181,076** levels
-- THEME_RETRO: **44,766** levels
+- THEME_VANILLA: **181,077** levels
+- THEME_RETRO: **44,767** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
 - None: **161,709** levels
 - Hard: **18,245** levels
 - Parkour: **17,903** levels
-- Art: **13,446** levels
+- Art: **13,447** levels
 - Chill: **13,241** levels
 - Quick: **12,312** levels
-- Hangout: **11,596** levels
+- Hangout: **11,597** levels
 - Long: **8,101** levels
 - Practice: **6,097** levels
-- falljam: **6,077** levels
-- Prank: **4,615** levels
+- falljam: **6,078** levels
+- Prank: **4,616** levels
 - Puzzle: **3,258** levels
 - Co-op: **2,991** levels
 ### Platforms
-- switch: **60,503** levels
-- ps5: **53,372** levels
+- switch: **60,504** levels
+- ps5: **53,373** levels
 - ps4: **37,156** levels
 - pc_egs: **35,389** levels
 - xsx: **20,136** levels
@@ -60,13 +60,13 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Tentacle Tantrum: **9,170** levels
 - Falling Stars (Chugu Bam Bam): **7,679** levels
 - Bean Thieves: **7,549** levels
-- Yatta Yatta: **6,390** levels
+- Yatta Yatta: **6,391** levels
 - Scubabeans: **5,224** levels
 - Random: **5,219** levels
 - Beans of the Round Table: **5,203** levels
 - Chill Your Beans: **4,933** levels
 - Long Wall: **4,678** levels
-- Clumsy Shuffle: **4,618** levels
+- Clumsy Shuffle: **4,619** levels
 - Falloween: **4,594** levels
 - Orbital Tumbling: **4,556** levels
 - Falling (in Love) on the Dancefloor: **4,474** levels
@@ -117,7 +117,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 10.8.0: **1,252** levels
 - 10.2.1: **1,125** levels
 - 10.3.0: **717** levels
-- 21.3.3: **711** levels
+- 21.3.3: **713** levels
 - 10.4.0: **659** levels
 - 10.1.0: **595** levels
 - 10.6.2: **586** levels
@@ -135,7 +135,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,205** levels
-- Explore: **13,132** levels
+- Explore: **13,134** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
