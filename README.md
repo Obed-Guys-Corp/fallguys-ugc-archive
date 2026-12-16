@@ -13,20 +13,20 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~227,108**
+- Total indexed levels: **~227,109**
 - Size: **~18.0 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **169,761** levels
-- GAMEMODE_SURVIVAL: **32,441** levels
+- GAMEMODE_SURVIVAL: **32,442** levels
 - GAMEMODE_POINTS: **23,768** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **181,174** levels
+- THEME_VANILLA: **181,175** levels
 - THEME_RETRO: **44,795** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **161,793** levels
+- None: **161,794** levels
 - Hard: **18,254** levels
 - Parkour: **17,913** levels
 - Art: **13,457** levels
@@ -43,7 +43,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - switch: **60,545** levels
 - ps5: **53,403** levels
 - ps4: **37,174** levels
-- pc_egs: **35,412** levels
+- pc_egs: **35,413** levels
 - xsx: **20,146** levels
 - xb1: **7,967** levels
 - pc_steam: **6,277** levels
@@ -54,7 +54,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - android: **1** level
 - ports3_1: **1** level
 ### Music
-- Fall 'n' Roll: **67,357** levels
+- Fall 'n' Roll: **67,358** levels
 - Digifal Guys: **17,887** levels
 - Final Fall: **9,577** levels
 - Tentacle Tantrum: **9,175** levels
@@ -116,7 +116,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 10.0.0: **1,581** levels
 - 10.8.0: **1,252** levels
 - 10.2.1: **1,125** levels
-- 21.3.3: **821** levels
+- 21.3.3: **822** levels
 - 10.3.0: **717** levels
 - 10.4.0: **659** levels
 - 10.1.0: **595** levels
@@ -135,7 +135,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,198** levels
-- Explore: **13,266** levels
+- Explore: **13,267** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
