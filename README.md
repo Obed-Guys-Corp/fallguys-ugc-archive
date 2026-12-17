@@ -13,22 +13,22 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~227,265**
+- Total indexed levels: **~227,267**
 - Size: **~18.0 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **169,880** levels
-- GAMEMODE_SURVIVAL: **32,458** levels
+- GAMEMODE_SURVIVAL: **32,460** levels
 - GAMEMODE_POINTS: **23,789** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **181,312** levels
-- THEME_RETRO: **44,814** levels
+- THEME_VANILLA: **181,313** levels
+- THEME_RETRO: **44,815** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **161,907** levels
-- Hard: **18,264** levels
-- Parkour: **17,922** levels
+- None: **161,908** levels
+- Hard: **18,265** levels
+- Parkour: **17,923** levels
 - Art: **13,473** levels
 - Chill: **13,259** levels
 - Quick: **12,325** levels
@@ -41,11 +41,11 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Co-op: **2,994** levels
 ### Platforms
 - switch: **60,599** levels
-- ps5: **53,438** levels
+- ps5: **53,439** levels
 - ps4: **37,203** levels
 - pc_egs: **35,434** levels
 - xsx: **20,157** levels
-- xb1: **7,970** levels
+- xb1: **7,971** levels
 - pc_steam: **6,280** levels
 - win: **6,172** levels
 - android_ega: **4** levels
@@ -64,7 +64,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Scubabeans: **5,230** levels
 - Random: **5,219** levels
 - Beans of the Round Table: **5,211** levels
-- Chill Your Beans: **4,942** levels
+- Chill Your Beans: **4,943** levels
 - Long Wall: **4,684** levels
 - Clumsy Shuffle: **4,623** levels
 - Falloween: **4,596** levels
@@ -80,7 +80,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Future Utobeania: **2,969** levels
 - Rumbling Waterfall: **2,947** levels
 - Crown Stack Overflow: **2,692** levels
-- Satellite Scramble: **2,596** levels
+- Satellite Scramble: **2,597** levels
 - Winter Fallympics: **2,560** levels
 - Grand Festifall: **2,389** levels
 - Of Fables And Falling: **2,350** levels
@@ -116,7 +116,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 10.0.0: **1,581** levels
 - 10.8.0: **1,252** levels
 - 10.2.1: **1,125** levels
-- 21.3.3: **941** levels
+- 21.3.3: **943** levels
 - 10.3.0: **717** levels
 - 10.4.0: **659** levels
 - 10.1.0: **595** levels
@@ -135,7 +135,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,189** levels
-- Explore: **13,432** levels
+- Explore: **13,434** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
