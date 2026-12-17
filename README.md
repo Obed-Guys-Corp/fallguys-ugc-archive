@@ -13,40 +13,40 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~227,163**
+- Total indexed levels: **~227,193**
 - Size: **~18.0 GB**
 ### Gamemodes
-- GAMEMODE_GAUNTLET: **169,805** levels
+- GAMEMODE_GAUNTLET: **169,829** levels
 - GAMEMODE_SURVIVAL: **32,449** levels
-- GAMEMODE_POINTS: **23,771** levels
+- GAMEMODE_POINTS: **23,777** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **181,224** levels
-- THEME_RETRO: **44,800** levels
+- THEME_VANILLA: **181,252** levels
+- THEME_RETRO: **44,802** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **161,833** levels
-- Hard: **18,257** levels
-- Parkour: **17,915** levels
-- Art: **13,465** levels
-- Chill: **13,252** levels
-- Quick: **12,322** levels
+- None: **161,852** levels
+- Hard: **18,260** levels
+- Parkour: **17,918** levels
+- Art: **13,468** levels
+- Chill: **13,256** levels
+- Quick: **12,323** levels
 - Hangout: **11,615** levels
-- Long: **8,103** levels
-- Practice: **6,105** levels
+- Long: **8,105** levels
+- Practice: **6,107** levels
 - falljam: **6,082** levels
-- Prank: **4,619** levels
+- Prank: **4,622** levels
 - Puzzle: **3,261** levels
-- Co-op: **2,992** levels
+- Co-op: **2,993** levels
 ### Platforms
-- switch: **60,562** levels
-- ps5: **53,417** levels
-- ps4: **37,183** levels
-- pc_egs: **35,418** levels
-- xsx: **20,153** levels
-- xb1: **7,967** levels
-- pc_steam: **6,279** levels
+- switch: **60,572** levels
+- ps5: **53,424** levels
+- ps4: **37,186** levels
+- pc_egs: **35,425** levels
+- xsx: **20,154** levels
+- xb1: **7,968** levels
+- pc_steam: **6,280** levels
 - win: **6,172** levels
 - android_ega: **4** levels
 - ios_ega: **3** levels
@@ -54,45 +54,45 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - android: **1** level
 - ports3_1: **1** level
 ### Music
-- Fall 'n' Roll: **67,374** levels
-- Digifal Guys: **17,888** levels
+- Fall 'n' Roll: **67,382** levels
+- Digifal Guys: **17,890** levels
 - Final Fall: **9,579** levels
-- Tentacle Tantrum: **9,180** levels
-- Falling Stars (Chugu Bam Bam): **7,688** levels
+- Tentacle Tantrum: **9,181** levels
+- Falling Stars (Chugu Bam Bam): **7,689** levels
 - Bean Thieves: **7,553** levels
-- Yatta Yatta: **6,395** levels
-- Scubabeans: **5,229** levels
+- Yatta Yatta: **6,396** levels
+- Scubabeans: **5,230** levels
 - Random: **5,219** levels
-- Beans of the Round Table: **5,208** levels
-- Chill Your Beans: **4,938** levels
+- Beans of the Round Table: **5,210** levels
+- Chill Your Beans: **4,939** levels
 - Long Wall: **4,683** levels
-- Clumsy Shuffle: **4,622** levels
+- Clumsy Shuffle: **4,623** levels
 - Falloween: **4,596** levels
 - Orbital Tumbling: **4,562** levels
-- Falling (in Love) on the Dancefloor: **4,477** levels
-- Fall For The Team: **4,427** levels
+- Falling (in Love) on the Dancefloor: **4,478** levels
+- Fall For The Team: **4,428** levels
 - DnB (Drum & Beans): **4,372** levels
-- Carousel Stumble: **4,222** levels
+- Carousel Stumble: **4,225** levels
 - Chimney Bean Bebop: **4,000** levels
 - Temple Tumble: **3,876** levels
 - Survive The Fall: **3,722** levels
 - Fall for the Queen Bean: **3,523** levels
-- Future Utobeania: **2,967** levels
+- Future Utobeania: **2,969** levels
 - Rumbling Waterfall: **2,947** levels
-- Crown Stack Overflow: **2,688** levels
+- Crown Stack Overflow: **2,690** levels
 - Satellite Scramble: **2,595** levels
 - Winter Fallympics: **2,557** levels
-- Grand Festifall: **2,387** levels
-- Of Fables And Falling: **2,346** levels
+- Grand Festifall: **2,388** levels
+- Of Fables And Falling: **2,347** levels
 - Sunken Seacrets: **2,278** levels
 - Beanary Computing: **2,260** levels
 - Main Room Beanstep: **2,105** levels
-- Skis On Beans: **1,666** levels
+- Skis On Beans: **1,667** levels
 - Sir Falls-A-Lot (William Fell): **1,538** levels
 - Virtual Beanity: **1,496** levels
 ### Versions
 - 21.3.0: **24,895** levels
-- 21.3.1: **18,618** levels
+- 21.3.1: **18,619** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -116,7 +116,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 10.0.0: **1,581** levels
 - 10.8.0: **1,252** levels
 - 10.2.1: **1,125** levels
-- 21.3.3: **845** levels
+- 21.3.3: **874** levels
 - 10.3.0: **717** levels
 - 10.4.0: **659** levels
 - 10.1.0: **595** levels
@@ -135,7 +135,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,196** levels
-- Explore: **13,323** levels
+- Explore: **13,353** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
