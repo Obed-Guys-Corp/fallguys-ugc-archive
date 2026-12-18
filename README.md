@@ -13,22 +13,22 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~227,363**
+- Total indexed levels: **~227,364**
 - Size: **~18.0 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **169,957** levels
-- GAMEMODE_SURVIVAL: **32,468** levels
+- GAMEMODE_SURVIVAL: **32,469** levels
 - GAMEMODE_POINTS: **23,800** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **181,387** levels
+- THEME_VANILLA: **181,388** levels
 - THEME_RETRO: **44,837** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
 - None: **161,969** levels
-- Hard: **18,275** levels
-- Parkour: **17,935** levels
+- Hard: **18,276** levels
+- Parkour: **17,936** levels
 - Art: **13,484** levels
 - Chill: **13,263** levels
 - Quick: **12,334** levels
@@ -40,7 +40,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Puzzle: **3,263** levels
 - Co-op: **2,995** levels
 ### Platforms
-- switch: **60,637** levels
+- switch: **60,638** levels
 - ps5: **53,462** levels
 - ps4: **37,215** levels
 - pc_egs: **35,446** levels
@@ -71,7 +71,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Orbital Tumbling: **4,565** levels
 - Falling (in Love) on the Dancefloor: **4,481** levels
 - Fall For The Team: **4,430** levels
-- DnB (Drum & Beans): **4,376** levels
+- DnB (Drum & Beans): **4,377** levels
 - Carousel Stumble: **4,227** levels
 - Chimney Bean Bebop: **4,004** levels
 - Temple Tumble: **3,879** levels
@@ -116,7 +116,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 10.0.0: **1,581** levels
 - 10.8.0: **1,252** levels
 - 10.2.1: **1,125** levels
-- 21.3.3: **1,023** levels
+- 21.3.3: **1,024** levels
 - 10.3.0: **717** levels
 - 10.4.0: **659** levels
 - 10.1.0: **595** levels
@@ -135,7 +135,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,183** levels
-- Explore: **13,536** levels
+- Explore: **13,537** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
