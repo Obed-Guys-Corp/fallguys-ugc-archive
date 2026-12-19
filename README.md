@@ -13,20 +13,20 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~227,568**
+- Total indexed levels: **~227,570**
 - Size: **~18.0 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **170,118** levels
-- GAMEMODE_SURVIVAL: **32,499** levels
+- GAMEMODE_SURVIVAL: **32,501** levels
 - GAMEMODE_POINTS: **23,813** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **181,553** levels
+- THEME_VANILLA: **181,555** levels
 - THEME_RETRO: **44,876** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **162,130** levels
+- None: **162,132** levels
 - Hard: **18,286** levels
 - Parkour: **17,948** levels
 - Art: **13,491** levels
@@ -41,9 +41,9 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Co-op: **2,999** levels
 ### Platforms
 - switch: **60,717** levels
-- ps5: **53,516** levels
+- ps5: **53,517** levels
 - ps4: **37,236** levels
-- pc_egs: **35,474** levels
+- pc_egs: **35,475** levels
 - xsx: **20,175** levels
 - xb1: **7,980** levels
 - pc_steam: **6,286** levels
@@ -57,7 +57,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Fall 'n' Roll: **67,484** levels
 - Digifal Guys: **17,919** levels
 - Final Fall: **9,592** levels
-- Tentacle Tantrum: **9,197** levels
+- Tentacle Tantrum: **9,198** levels
 - Falling Stars (Chugu Bam Bam): **7,704** levels
 - Bean Thieves: **7,563** levels
 - Yatta Yatta: **6,404** levels
@@ -76,7 +76,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Chimney Bean Bebop: **4,009** levels
 - Temple Tumble: **3,881** levels
 - Survive The Fall: **3,730** levels
-- Fall for the Queen Bean: **3,524** levels
+- Fall for the Queen Bean: **3,525** levels
 - Future Utobeania: **2,971** levels
 - Rumbling Waterfall: **2,953** levels
 - Crown Stack Overflow: **2,697** levels
@@ -115,7 +115,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 21.0.0: **2,185** levels
 - 10.0.0: **1,581** levels
 - 10.8.0: **1,252** levels
-- 21.3.3: **1,192** levels
+- 21.3.3: **1,194** levels
 - 10.2.1: **1,125** levels
 - 10.3.0: **717** levels
 - 10.4.0: **659** levels
@@ -135,7 +135,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,164** levels
-- Explore: **13,760** levels
+- Explore: **13,762** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
