@@ -13,26 +13,26 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~227,570**
+- Total indexed levels: **~227,571**
 - Size: **~18.0 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **170,118** levels
-- GAMEMODE_SURVIVAL: **32,501** levels
+- GAMEMODE_SURVIVAL: **32,502** levels
 - GAMEMODE_POINTS: **23,813** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **181,555** levels
+- THEME_VANILLA: **181,556** levels
 - THEME_RETRO: **44,876** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
 - None: **162,132** levels
 - Hard: **18,286** levels
-- Parkour: **17,948** levels
+- Parkour: **17,949** levels
 - Art: **13,491** levels
 - Chill: **13,272** levels
 - Quick: **12,341** levels
-- Hangout: **11,637** levels
+- Hangout: **11,638** levels
 - Long: **8,118** levels
 - Practice: **6,117** levels
 - falljam: **6,090** levels
@@ -43,7 +43,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - switch: **60,717** levels
 - ps5: **53,517** levels
 - ps4: **37,236** levels
-- pc_egs: **35,475** levels
+- pc_egs: **35,476** levels
 - xsx: **20,175** levels
 - xb1: **7,980** levels
 - pc_steam: **6,286** levels
@@ -65,7 +65,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Beans of the Round Table: **5,226** levels
 - Random: **5,219** levels
 - Chill Your Beans: **4,952** levels
-- Long Wall: **4,689** levels
+- Long Wall: **4,690** levels
 - Clumsy Shuffle: **4,636** levels
 - Falloween: **4,600** levels
 - Orbital Tumbling: **4,573** levels
@@ -115,7 +115,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 21.0.0: **2,185** levels
 - 10.0.0: **1,581** levels
 - 10.8.0: **1,252** levels
-- 21.3.3: **1,194** levels
+- 21.3.3: **1,195** levels
 - 10.2.1: **1,125** levels
 - 10.3.0: **717** levels
 - 10.4.0: **659** levels
@@ -135,7 +135,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,164** levels
-- Explore: **13,762** levels
+- Explore: **13,763** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
