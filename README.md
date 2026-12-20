@@ -13,20 +13,20 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~227,650**
+- Total indexed levels: **~227,651**
 - Size: **~18.0 GB**
 ### Gamemodes
-- GAMEMODE_GAUNTLET: **170,182** levels
+- GAMEMODE_GAUNTLET: **170,183** levels
 - GAMEMODE_SURVIVAL: **32,504** levels
 - GAMEMODE_POINTS: **23,826** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
 - THEME_VANILLA: **181,624** levels
-- THEME_RETRO: **44,887** levels
+- THEME_RETRO: **44,888** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **162,189** levels
+- None: **162,190** levels
 - Hard: **18,289** levels
 - Parkour: **17,953** levels
 - Art: **13,498** levels
@@ -42,7 +42,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 ### Platforms
 - switch: **60,741** levels
 - ps5: **53,535** levels
-- ps4: **37,244** levels
+- ps4: **37,245** levels
 - pc_egs: **35,494** levels
 - xsx: **20,181** levels
 - xb1: **7,985** levels
@@ -55,7 +55,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - ports3_1: **1** level
 ### Music
 - Fall 'n' Roll: **67,510** levels
-- Digifal Guys: **17,924** levels
+- Digifal Guys: **17,925** levels
 - Final Fall: **9,595** levels
 - Tentacle Tantrum: **9,201** levels
 - Falling Stars (Chugu Bam Bam): **7,707** levels
@@ -92,7 +92,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Virtual Beanity: **1,497** levels
 ### Versions
 - 21.3.0: **24,895** levels
-- 21.3.1: **18,686** levels
+- 21.3.1: **18,687** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -134,8 +134,8 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 20.0.98: **1** level
 - 11.0.0: **1** level
 ### Sources
-- FGAnalyst: **210,161** levels
-- Explore: **13,845** levels
+- FGAnalyst: **210,152** levels
+- Explore: **13,855** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
