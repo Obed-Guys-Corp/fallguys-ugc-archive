@@ -13,20 +13,20 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~227,854**
+- Total indexed levels: **~227,855**
 - Size: **~18.1 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **170,346** levels
 - GAMEMODE_SURVIVAL: **32,532** levels
-- GAMEMODE_POINTS: **23,838** levels
+- GAMEMODE_POINTS: **23,839** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **181,784** levels
+- THEME_VANILLA: **181,785** levels
 - THEME_RETRO: **44,931** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **162,334** levels
+- None: **162,335** levels
 - Hard: **18,305** levels
 - Parkour: **17,969** levels
 - Art: **13,511** levels
@@ -40,7 +40,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Puzzle: **3,278** levels
 - Co-op: **3,005** levels
 ### Platforms
-- switch: **60,823** levels
+- switch: **60,824** levels
 - ps5: **53,589** levels
 - ps4: **37,275** levels
 - pc_egs: **35,517** levels
@@ -55,7 +55,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - ports3_1: **1** level
 ### Music
 - Fall 'n' Roll: **67,568** levels
-- Digifal Guys: **17,939** levels
+- Digifal Guys: **17,940** levels
 - Final Fall: **9,604** levels
 - Tentacle Tantrum: **9,213** levels
 - Falling Stars (Chugu Bam Bam): **7,712** levels
@@ -114,7 +114,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 10.8.1: **2,266** levels
 - 21.0.0: **2,185** levels
 - 10.0.0: **1,581** levels
-- 21.3.3: **1,448** levels
+- 21.3.3: **1,449** levels
 - 10.8.0: **1,252** levels
 - 10.2.1: **1,125** levels
 - 10.3.0: **717** levels
@@ -135,7 +135,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,149** levels
-- Explore: **14,061** levels
+- Explore: **14,062** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
