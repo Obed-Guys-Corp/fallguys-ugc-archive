@@ -13,23 +13,23 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~227,866**
+- Total indexed levels: **~227,867**
 - Size: **~18.1 GB**
 ### Gamemodes
-- GAMEMODE_GAUNTLET: **170,356** levels
+- GAMEMODE_GAUNTLET: **170,357** levels
 - GAMEMODE_SURVIVAL: **32,533** levels
 - GAMEMODE_POINTS: **23,839** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
 - THEME_VANILLA: **181,793** levels
-- THEME_RETRO: **44,934** levels
+- THEME_RETRO: **44,935** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
 - None: **162,340** levels
 - Hard: **18,306** levels
-- Parkour: **17,973** levels
-- Art: **13,511** levels
+- Parkour: **17,974** levels
+- Art: **13,512** levels
 - Chill: **13,293** levels
 - Quick: **12,359** levels
 - Hangout: **11,656** levels
@@ -42,7 +42,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 ### Platforms
 - switch: **60,828** levels
 - ps5: **53,592** levels
-- ps4: **37,278** levels
+- ps4: **37,279** levels
 - pc_egs: **35,518** levels
 - xsx: **20,189** levels
 - xb1: **7,991** levels
@@ -77,7 +77,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Temple Tumble: **3,886** levels
 - Survive The Fall: **3,734** levels
 - Fall for the Queen Bean: **3,528** levels
-- Future Utobeania: **2,972** levels
+- Future Utobeania: **2,973** levels
 - Rumbling Waterfall: **2,959** levels
 - Crown Stack Overflow: **2,699** levels
 - Satellite Scramble: **2,600** levels
@@ -114,7 +114,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 10.8.1: **2,266** levels
 - 21.0.0: **2,185** levels
 - 10.0.0: **1,581** levels
-- 21.3.3: **1,458** levels
+- 21.3.3: **1,459** levels
 - 10.8.0: **1,252** levels
 - 10.2.1: **1,125** levels
 - 10.3.0: **717** levels
@@ -135,7 +135,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,133** levels
-- Explore: **14,089** levels
+- Explore: **14,090** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
