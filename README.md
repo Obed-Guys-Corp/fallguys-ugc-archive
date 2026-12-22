@@ -13,20 +13,20 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~227,951**
+- Total indexed levels: **~227,954**
 - Size: **~18.1 GB**
 ### Gamemodes
-- GAMEMODE_GAUNTLET: **170,417** levels
-- GAMEMODE_SURVIVAL: **32,549** levels
+- GAMEMODE_GAUNTLET: **170,419** levels
+- GAMEMODE_SURVIVAL: **32,550** levels
 - GAMEMODE_POINTS: **23,847** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **181,869** levels
+- THEME_VANILLA: **181,872** levels
 - THEME_RETRO: **44,943** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **162,400** levels
+- None: **162,403** levels
 - Hard: **18,313** levels
 - Parkour: **17,980** levels
 - Art: **13,519** levels
@@ -40,8 +40,8 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Puzzle: **3,278** levels
 - Co-op: **3,006** levels
 ### Platforms
-- switch: **60,863** levels
-- ps5: **53,611** levels
+- switch: **60,865** levels
+- ps5: **53,612** levels
 - ps4: **37,293** levels
 - pc_egs: **35,527** levels
 - xsx: **20,194** levels
@@ -54,7 +54,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - android: **1** level
 - ports3_1: **1** level
 ### Music
-- Fall 'n' Roll: **67,592** levels
+- Fall 'n' Roll: **67,594** levels
 - Digifal Guys: **17,945** levels
 - Final Fall: **9,605** levels
 - Tentacle Tantrum: **9,219** levels
@@ -80,7 +80,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Future Utobeania: **2,974** levels
 - Rumbling Waterfall: **2,962** levels
 - Crown Stack Overflow: **2,702** levels
-- Satellite Scramble: **2,600** levels
+- Satellite Scramble: **2,601** levels
 - Winter Fallympics: **2,588** levels
 - Grand Festifall: **2,398** levels
 - Of Fables And Falling: **2,357** levels
@@ -91,8 +91,8 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Sir Falls-A-Lot (William Fell): **1,545** levels
 - Virtual Beanity: **1,500** levels
 ### Versions
-- 21.3.0: **24,895** levels
-- 21.3.1: **18,708** levels
+- 21.3.0: **24,896** levels
+- 21.3.1: **18,709** levels
 - 21.2.0: **16,431** levels
 - 11.1.0: **16,142** levels
 - 21.1.2: **15,445** levels
@@ -114,7 +114,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 10.8.1: **2,266** levels
 - 21.0.0: **2,185** levels
 - 10.0.0: **1,581** levels
-- 21.3.3: **1,541** levels
+- 21.3.3: **1,542** levels
 - 10.8.0: **1,252** levels
 - 10.2.1: **1,125** levels
 - 10.3.0: **717** levels
@@ -134,8 +134,8 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 20.0.98: **1** level
 - 11.0.0: **1** level
 ### Sources
-- FGAnalyst: **210,133** levels
-- Explore: **14,174** levels
+- FGAnalyst: **210,130** levels
+- Explore: **14,180** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
