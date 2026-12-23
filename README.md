@@ -134,8 +134,8 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 20.0.98: **1** level
 - 11.0.0: **1** level
 ### Sources
-- FGAnalyst: **210,116** levels
-- Explore: **14,546** levels
+- FGAnalyst: **210,115** levels
+- Explore: **14,547** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
