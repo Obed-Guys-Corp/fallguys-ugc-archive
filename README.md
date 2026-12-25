@@ -13,25 +13,25 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~228,599**
+- Total indexed levels: **~228,602**
 - Size: **~18.1 GB**
 ### Gamemodes
-- GAMEMODE_GAUNTLET: **170,918** levels
+- GAMEMODE_GAUNTLET: **170,921** levels
 - GAMEMODE_SURVIVAL: **32,615** levels
 - GAMEMODE_POINTS: **23,928** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **182,403** levels
-- THEME_RETRO: **45,057** levels
+- THEME_VANILLA: **182,405** levels
+- THEME_RETRO: **45,058** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **162,882** levels
-- Hard: **18,350** levels
-- Parkour: **18,025** levels
+- None: **162,883** levels
+- Hard: **18,352** levels
+- Parkour: **18,026** levels
 - Art: **13,555** levels
 - Chill: **13,341** levels
-- Quick: **12,392** levels
+- Quick: **12,393** levels
 - Hangout: **11,706** levels
 - Long: **8,145** levels
 - Practice: **6,146** levels
@@ -40,9 +40,9 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Puzzle: **3,288** levels
 - Co-op: **3,015** levels
 ### Platforms
-- switch: **61,113** levels
-- ps5: **53,768** levels
-- ps4: **37,394** levels
+- switch: **61,114** levels
+- ps5: **53,769** levels
+- ps4: **37,395** levels
 - pc_egs: **35,582** levels
 - xsx: **20,249** levels
 - xb1: **8,009** levels
@@ -55,7 +55,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - ports3_1: **1** level
 ### Music
 - Fall 'n' Roll: **67,780** levels
-- Digifal Guys: **17,988** levels
+- Digifal Guys: **17,989** levels
 - Final Fall: **9,620** levels
 - Tentacle Tantrum: **9,251** levels
 - Falling Stars (Chugu Bam Bam): **7,744** levels
@@ -80,8 +80,8 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Future Utobeania: **2,979** levels
 - Rumbling Waterfall: **2,973** levels
 - Crown Stack Overflow: **2,706** levels
-- Winter Fallympics: **2,617** levels
-- Satellite Scramble: **2,608** levels
+- Winter Fallympics: **2,618** levels
+- Satellite Scramble: **2,609** levels
 - Grand Festifall: **2,406** levels
 - Of Fables And Falling: **2,367** levels
 - Sunken Seacrets: **2,285** levels
@@ -113,7 +113,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 10.9.1: **2,289** levels
 - 10.8.1: **2,266** levels
 - 21.0.0: **2,185** levels
-- 21.3.3: **2,149** levels
+- 21.3.3: **2,152** levels
 - 10.0.0: **1,581** levels
 - 10.8.0: **1,252** levels
 - 10.2.1: **1,125** levels
@@ -134,8 +134,8 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 20.0.98: **1** level
 - 11.0.0: **1** level
 ### Sources
-- FGAnalyst: **210,109** levels
-- Explore: **14,846** levels
+- FGAnalyst: **210,102** levels
+- Explore: **14,856** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
