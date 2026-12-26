@@ -13,39 +13,39 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~228,791**
+- Total indexed levels: **~228,804**
 - Size: **~18.2 GB**
 ### Gamemodes
-- GAMEMODE_GAUNTLET: **171,066** levels
-- GAMEMODE_SURVIVAL: **32,636** levels
-- GAMEMODE_POINTS: **23,951** levels
+- GAMEMODE_GAUNTLET: **171,076** levels
+- GAMEMODE_SURVIVAL: **32,638** levels
+- GAMEMODE_POINTS: **23,952** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **182,564** levels
-- THEME_RETRO: **45,088** levels
+- THEME_VANILLA: **182,575** levels
+- THEME_RETRO: **45,090** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **163,002** levels
-- Hard: **18,366** levels
-- Parkour: **18,039** levels
+- None: **163,010** levels
+- Hard: **18,367** levels
+- Parkour: **18,040** levels
 - Art: **13,571** levels
-- Chill: **13,355** levels
+- Chill: **13,357** levels
 - Quick: **12,408** levels
-- Hangout: **11,729** levels
-- Long: **8,154** levels
+- Hangout: **11,731** levels
+- Long: **8,155** levels
 - Practice: **6,157** levels
 - falljam: **6,114** levels
 - Prank: **4,648** levels
-- Puzzle: **3,291** levels
+- Puzzle: **3,292** levels
 - Co-op: **3,020** levels
 ### Platforms
-- switch: **61,193** levels
-- ps5: **53,818** levels
+- switch: **61,199** levels
+- ps5: **53,822** levels
 - ps4: **37,413** levels
 - pc_egs: **35,609** levels
-- xsx: **20,259** levels
-- xb1: **8,014** levels
+- xsx: **20,261** levels
+- xb1: **8,015** levels
 - pc_steam: **6,301** levels
 - win: **6,172** levels
 - android_ega: **4** levels
@@ -54,15 +54,15 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - android: **1** level
 - ports3_1: **1** level
 ### Music
-- Fall 'n' Roll: **67,828** levels
+- Fall 'n' Roll: **67,832** levels
 - Digifal Guys: **18,003** levels
 - Final Fall: **9,627** levels
 - Tentacle Tantrum: **9,259** levels
 - Falling Stars (Chugu Bam Bam): **7,751** levels
-- Bean Thieves: **7,609** levels
+- Bean Thieves: **7,611** levels
 - Yatta Yatta: **6,445** levels
-- Scubabeans: **5,256** levels
-- Beans of the Round Table: **5,249** levels
+- Scubabeans: **5,257** levels
+- Beans of the Round Table: **5,250** levels
 - Random: **5,219** levels
 - Chill Your Beans: **4,980** levels
 - Long Wall: **4,719** levels
@@ -73,7 +73,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Fall For The Team: **4,456** levels
 - DnB (Drum & Beans): **4,399** levels
 - Carousel Stumble: **4,260** levels
-- Chimney Bean Bebop: **4,044** levels
+- Chimney Bean Bebop: **4,046** levels
 - Temple Tumble: **3,901** levels
 - Survive The Fall: **3,746** levels
 - Fall for the Queen Bean: **3,538** levels
@@ -82,12 +82,12 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Crown Stack Overflow: **2,710** levels
 - Winter Fallympics: **2,627** levels
 - Satellite Scramble: **2,612** levels
-- Grand Festifall: **2,411** levels
+- Grand Festifall: **2,412** levels
 - Of Fables And Falling: **2,375** levels
-- Sunken Seacrets: **2,288** levels
+- Sunken Seacrets: **2,289** levels
 - Beanary Computing: **2,274** levels
 - Main Room Beanstep: **2,116** levels
-- Skis On Beans: **1,705** levels
+- Skis On Beans: **1,706** levels
 - Sir Falls-A-Lot (William Fell): **1,552** levels
 - Virtual Beanity: **1,510** levels
 ### Versions
@@ -110,7 +110,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.2.1: **6,188** levels
 - 11.6.1: **4,342** levels
 - 21.1.1: **3,624** levels
-- 21.3.3: **2,336** levels
+- 21.3.3: **2,349** levels
 - 10.9.1: **2,289** levels
 - 10.8.1: **2,266** levels
 - 21.0.0: **2,185** levels
@@ -135,7 +135,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,098** levels
-- Explore: **15,049** levels
+- Explore: **15,062** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
