@@ -13,15 +13,15 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~228,749**
+- Total indexed levels: **~228,750**
 - Size: **~18.1 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **171,030** levels
 - GAMEMODE_SURVIVAL: **32,634** levels
-- GAMEMODE_POINTS: **23,947** levels
+- GAMEMODE_POINTS: **23,948** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **182,527** levels
+- THEME_VANILLA: **182,528** levels
 - THEME_RETRO: **45,083** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
@@ -32,9 +32,9 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Art: **13,568** levels
 - Chill: **13,355** levels
 - Quick: **12,404** levels
-- Hangout: **11,725** levels
+- Hangout: **11,726** levels
 - Long: **8,154** levels
-- Practice: **6,152** levels
+- Practice: **6,153** levels
 - falljam: **6,112** levels
 - Prank: **4,648** levels
 - Puzzle: **3,290** levels
@@ -44,7 +44,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - ps5: **53,808** levels
 - ps4: **37,406** levels
 - pc_egs: **35,604** levels
-- xsx: **20,255** levels
+- xsx: **20,256** levels
 - xb1: **8,014** levels
 - pc_steam: **6,301** levels
 - win: **6,172** levels
@@ -76,7 +76,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Chimney Bean Bebop: **4,044** levels
 - Temple Tumble: **3,901** levels
 - Survive The Fall: **3,746** levels
-- Fall for the Queen Bean: **3,537** levels
+- Fall for the Queen Bean: **3,538** levels
 - Future Utobeania: **2,982** levels
 - Rumbling Waterfall: **2,974** levels
 - Crown Stack Overflow: **2,710** levels
@@ -110,7 +110,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.2.1: **6,188** levels
 - 11.6.1: **4,342** levels
 - 21.1.1: **3,624** levels
-- 21.3.3: **2,294** levels
+- 21.3.3: **2,295** levels
 - 10.9.1: **2,289** levels
 - 10.8.1: **2,266** levels
 - 21.0.0: **2,185** levels
@@ -135,7 +135,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,101** levels
-- Explore: **15,004** levels
+- Explore: **15,005** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
