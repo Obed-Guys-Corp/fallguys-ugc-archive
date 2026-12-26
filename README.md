@@ -13,15 +13,15 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~228,811**
+- Total indexed levels: **~228,812**
 - Size: **~18.2 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **171,081** levels
-- GAMEMODE_SURVIVAL: **32,640** levels
+- GAMEMODE_SURVIVAL: **32,641** levels
 - GAMEMODE_POINTS: **23,952** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **182,580** levels
+- THEME_VANILLA: **182,581** levels
 - THEME_RETRO: **45,092** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
@@ -29,10 +29,10 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - None: **163,014** levels
 - Hard: **18,369** levels
 - Parkour: **18,040** levels
-- Art: **13,571** levels
+- Art: **13,572** levels
 - Chill: **13,357** levels
 - Quick: **12,408** levels
-- Hangout: **11,733** levels
+- Hangout: **11,734** levels
 - Long: **8,155** levels
 - Practice: **6,158** levels
 - falljam: **6,114** levels
@@ -43,7 +43,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - switch: **61,201** levels
 - ps5: **53,825** levels
 - ps4: **37,413** levels
-- pc_egs: **35,610** levels
+- pc_egs: **35,611** levels
 - xsx: **20,261** levels
 - xb1: **8,015** levels
 - pc_steam: **6,302** levels
@@ -71,7 +71,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Orbital Tumbling: **4,594** levels
 - Falling (in Love) on the Dancefloor: **4,507** levels
 - Fall For The Team: **4,456** levels
-- DnB (Drum & Beans): **4,399** levels
+- DnB (Drum & Beans): **4,400** levels
 - Carousel Stumble: **4,260** levels
 - Chimney Bean Bebop: **4,046** levels
 - Temple Tumble: **3,901** levels
@@ -110,7 +110,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.2.1: **6,188** levels
 - 11.6.1: **4,342** levels
 - 21.1.1: **3,624** levels
-- 21.3.3: **2,356** levels
+- 21.3.3: **2,357** levels
 - 10.9.1: **2,289** levels
 - 10.8.1: **2,266** levels
 - 21.0.0: **2,185** levels
@@ -135,7 +135,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,098** levels
-- Explore: **15,069** levels
+- Explore: **15,070** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
