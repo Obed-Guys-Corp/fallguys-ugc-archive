@@ -13,22 +13,22 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~228,822**
+- Total indexed levels: **~228,825**
 - Size: **~18.2 GB**
 ### Gamemodes
-- GAMEMODE_GAUNTLET: **171,086** levels
+- GAMEMODE_GAUNTLET: **171,089** levels
 - GAMEMODE_SURVIVAL: **32,644** levels
 - GAMEMODE_POINTS: **23,954** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **182,589** levels
+- THEME_VANILLA: **182,592** levels
 - THEME_RETRO: **45,094** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **163,021** levels
-- Hard: **18,371** levels
-- Parkour: **18,041** levels
+- None: **163,023** levels
+- Hard: **18,372** levels
+- Parkour: **18,042** levels
 - Art: **13,573** levels
 - Chill: **13,357** levels
 - Quick: **12,408** levels
@@ -40,8 +40,8 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Puzzle: **3,292** levels
 - Co-op: **3,020** levels
 ### Platforms
-- switch: **61,206** levels
-- ps5: **53,826** levels
+- switch: **61,207** levels
+- ps5: **53,828** levels
 - ps4: **37,414** levels
 - pc_egs: **35,613** levels
 - xsx: **20,262** levels
@@ -54,7 +54,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - android: **1** level
 - ports3_1: **1** level
 ### Music
-- Fall 'n' Roll: **67,834** levels
+- Fall 'n' Roll: **67,836** levels
 - Digifal Guys: **18,004** levels
 - Final Fall: **9,628** levels
 - Tentacle Tantrum: **9,262** levels
@@ -77,7 +77,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Temple Tumble: **3,901** levels
 - Survive The Fall: **3,747** levels
 - Fall for the Queen Bean: **3,538** levels
-- Future Utobeania: **2,983** levels
+- Future Utobeania: **2,984** levels
 - Rumbling Waterfall: **2,974** levels
 - Crown Stack Overflow: **2,710** levels
 - Winter Fallympics: **2,627** levels
@@ -110,7 +110,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.2.1: **6,188** levels
 - 11.6.1: **4,342** levels
 - 21.1.1: **3,624** levels
-- 21.3.3: **2,367** levels
+- 21.3.3: **2,370** levels
 - 10.9.1: **2,289** levels
 - 10.8.1: **2,266** levels
 - 21.0.0: **2,185** levels
@@ -135,7 +135,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,098** levels
-- Explore: **15,080** levels
+- Explore: **15,083** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
