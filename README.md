@@ -13,20 +13,20 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~228,986**
+- Total indexed levels: **~228,987**
 - Size: **~18.2 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **171,213** levels
-- GAMEMODE_SURVIVAL: **32,660** levels
+- GAMEMODE_SURVIVAL: **32,661** levels
 - GAMEMODE_POINTS: **23,975** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **182,725** levels
+- THEME_VANILLA: **182,726** levels
 - THEME_RETRO: **45,122** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **163,131** levels
+- None: **163,132** levels
 - Hard: **18,384** levels
 - Parkour: **18,057** levels
 - Art: **13,584** levels
@@ -40,7 +40,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Puzzle: **3,295** levels
 - Co-op: **3,022** levels
 ### Platforms
-- switch: **61,259** levels
+- switch: **61,260** levels
 - ps5: **53,871** levels
 - ps4: **37,442** levels
 - pc_egs: **35,639** levels
@@ -73,7 +73,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Fall For The Team: **4,459** levels
 - DnB (Drum & Beans): **4,403** levels
 - Carousel Stumble: **4,262** levels
-- Chimney Bean Bebop: **4,049** levels
+- Chimney Bean Bebop: **4,050** levels
 - Temple Tumble: **3,902** levels
 - Survive The Fall: **3,749** levels
 - Fall for the Queen Bean: **3,538** levels
@@ -110,7 +110,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.2.1: **6,188** levels
 - 11.6.1: **4,342** levels
 - 21.1.1: **3,624** levels
-- 21.3.3: **2,531** levels
+- 21.3.3: **2,532** levels
 - 10.9.1: **2,289** levels
 - 10.8.1: **2,266** levels
 - 21.0.0: **2,185** levels
@@ -135,7 +135,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,091** levels
-- Explore: **15,251** levels
+- Explore: **15,252** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
