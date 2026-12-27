@@ -13,22 +13,22 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~228,869**
+- Total indexed levels: **~228,871**
 - Size: **~18.2 GB**
 ### Gamemodes
-- GAMEMODE_GAUNTLET: **171,118** levels
+- GAMEMODE_GAUNTLET: **171,120** levels
 - GAMEMODE_SURVIVAL: **32,653** levels
 - GAMEMODE_POINTS: **23,960** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **182,626** levels
-- THEME_RETRO: **45,104** levels
+- THEME_VANILLA: **182,627** levels
+- THEME_RETRO: **45,105** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **163,058** levels
-- Hard: **18,375** levels
-- Parkour: **18,044** levels
+- None: **163,059** levels
+- Hard: **18,376** levels
+- Parkour: **18,045** levels
 - Art: **13,575** levels
 - Chill: **13,360** levels
 - Quick: **12,411** levels
@@ -40,9 +40,9 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Puzzle: **3,293** levels
 - Co-op: **3,020** levels
 ### Platforms
-- switch: **61,220** levels
+- switch: **61,221** levels
 - ps5: **53,842** levels
-- ps4: **37,421** levels
+- ps4: **37,422** levels
 - pc_egs: **35,622** levels
 - xsx: **20,262** levels
 - xb1: **8,016** levels
@@ -59,7 +59,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Final Fall: **9,628** levels
 - Tentacle Tantrum: **9,264** levels
 - Falling Stars (Chugu Bam Bam): **7,752** levels
-- Bean Thieves: **7,613** levels
+- Bean Thieves: **7,614** levels
 - Yatta Yatta: **6,447** levels
 - Scubabeans: **5,259** levels
 - Beans of the Round Table: **5,251** levels
@@ -81,7 +81,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Rumbling Waterfall: **2,974** levels
 - Crown Stack Overflow: **2,710** levels
 - Winter Fallympics: **2,628** levels
-- Satellite Scramble: **2,612** levels
+- Satellite Scramble: **2,613** levels
 - Grand Festifall: **2,413** levels
 - Of Fables And Falling: **2,378** levels
 - Sunken Seacrets: **2,290** levels
@@ -110,7 +110,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.2.1: **6,188** levels
 - 11.6.1: **4,342** levels
 - 21.1.1: **3,624** levels
-- 21.3.3: **2,414** levels
+- 21.3.3: **2,416** levels
 - 10.9.1: **2,289** levels
 - 10.8.1: **2,266** levels
 - 21.0.0: **2,185** levels
@@ -134,8 +134,8 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 20.0.98: **1** level
 - 11.0.0: **1** level
 ### Sources
-- FGAnalyst: **210,098** levels
-- Explore: **15,127** levels
+- FGAnalyst: **210,097** levels
+- Explore: **15,130** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
