@@ -13,24 +13,24 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~229,224**
+- Total indexed levels: **~229,226**
 - Size: **~18.2 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **171,389** levels
-- GAMEMODE_SURVIVAL: **32,687** levels
-- GAMEMODE_POINTS: **24,010** levels
+- GAMEMODE_SURVIVAL: **32,688** levels
+- GAMEMODE_POINTS: **24,011** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **182,907** levels
+- THEME_VANILLA: **182,909** levels
 - THEME_RETRO: **45,178** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **163,288** levels
+- None: **163,289** levels
 - Hard: **18,409** levels
 - Parkour: **18,075** levels
-- Art: **13,605** levels
-- Chill: **13,382** levels
+- Art: **13,606** levels
+- Chill: **13,383** levels
 - Quick: **12,440** levels
 - Hangout: **11,767** levels
 - Long: **8,166** levels
@@ -40,7 +40,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Puzzle: **3,300** levels
 - Co-op: **3,025** levels
 ### Platforms
-- switch: **61,363** levels
+- switch: **61,365** levels
 - ps5: **53,927** levels
 - ps4: **37,474** levels
 - pc_egs: **35,668** levels
@@ -71,7 +71,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Orbital Tumbling: **4,600** levels
 - Falling (in Love) on the Dancefloor: **4,515** levels
 - Fall For The Team: **4,463** levels
-- DnB (Drum & Beans): **4,406** levels
+- DnB (Drum & Beans): **4,407** levels
 - Carousel Stumble: **4,271** levels
 - Chimney Bean Bebop: **4,057** levels
 - Temple Tumble: **3,905** levels
@@ -83,7 +83,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Winter Fallympics: **2,634** levels
 - Satellite Scramble: **2,618** levels
 - Grand Festifall: **2,421** levels
-- Of Fables And Falling: **2,382** levels
+- Of Fables And Falling: **2,383** levels
 - Sunken Seacrets: **2,295** levels
 - Beanary Computing: **2,281** levels
 - Main Room Beanstep: **2,118** levels
@@ -110,7 +110,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.2.1: **6,188** levels
 - 11.6.1: **4,342** levels
 - 21.1.1: **3,624** levels
-- 21.3.3: **2,764** levels
+- 21.3.3: **2,766** levels
 - 10.9.1: **2,289** levels
 - 10.8.1: **2,266** levels
 - 21.0.0: **2,185** levels
@@ -135,7 +135,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,078** levels
-- Explore: **15,502** levels
+- Explore: **15,504** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
