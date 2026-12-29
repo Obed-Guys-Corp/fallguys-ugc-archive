@@ -13,20 +13,20 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~229,277**
+- Total indexed levels: **~229,278**
 - Size: **~18.2 GB**
 ### Gamemodes
-- GAMEMODE_GAUNTLET: **171,432** levels
+- GAMEMODE_GAUNTLET: **171,433** levels
 - GAMEMODE_SURVIVAL: **32,692** levels
 - GAMEMODE_POINTS: **24,015** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **182,952** levels
+- THEME_VANILLA: **182,953** levels
 - THEME_RETRO: **45,186** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **163,324** levels
+- None: **163,325** levels
 - Hard: **18,413** levels
 - Parkour: **18,075** levels
 - Art: **13,608** levels
@@ -42,7 +42,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 ### Platforms
 - switch: **61,391** levels
 - ps5: **53,937** levels
-- ps4: **37,478** levels
+- ps4: **37,479** levels
 - pc_egs: **35,673** levels
 - xsx: **20,285** levels
 - xb1: **8,024** levels
@@ -54,7 +54,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - android: **1** level
 - ports3_1: **1** level
 ### Music
-- Fall 'n' Roll: **67,953** levels
+- Fall 'n' Roll: **67,954** levels
 - Digifal Guys: **18,043** levels
 - Final Fall: **9,639** levels
 - Tentacle Tantrum: **9,283** levels
@@ -110,7 +110,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.2.1: **6,188** levels
 - 11.6.1: **4,342** levels
 - 21.1.1: **3,624** levels
-- 21.3.3: **2,815** levels
+- 21.3.3: **2,816** levels
 - 10.9.1: **2,289** levels
 - 10.8.1: **2,266** levels
 - 21.0.0: **2,185** levels
@@ -135,7 +135,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,074** levels
-- Explore: **15,559** levels
+- Explore: **15,560** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
