@@ -13,22 +13,22 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~229,356**
+- Total indexed levels: **~229,357**
 - Size: **~18.2 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **171,495** levels
-- GAMEMODE_SURVIVAL: **32,702** levels
+- GAMEMODE_SURVIVAL: **32,703** levels
 - GAMEMODE_POINTS: **24,021** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **183,020** levels
+- THEME_VANILLA: **183,021** levels
 - THEME_RETRO: **45,197** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
 - None: **163,375** levels
-- Hard: **18,420** levels
-- Parkour: **18,085** levels
+- Hard: **18,421** levels
+- Parkour: **18,086** levels
 - Art: **13,616** levels
 - Chill: **13,394** levels
 - Quick: **12,446** levels
@@ -43,7 +43,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - switch: **61,419** levels
 - ps5: **53,957** levels
 - ps4: **37,493** levels
-- pc_egs: **35,684** levels
+- pc_egs: **35,685** levels
 - xsx: **20,290** levels
 - xb1: **8,024** levels
 - pc_steam: **6,305** levels
@@ -61,7 +61,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Falling Stars (Chugu Bam Bam): **7,766** levels
 - Bean Thieves: **7,633** levels
 - Yatta Yatta: **6,456** levels
-- Scubabeans: **5,272** levels
+- Scubabeans: **5,273** levels
 - Beans of the Round Table: **5,265** levels
 - Random: **5,219** levels
 - Chill Your Beans: **4,995** levels
@@ -110,7 +110,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.2.1: **6,188** levels
 - 11.6.1: **4,342** levels
 - 21.1.1: **3,624** levels
-- 21.3.3: **2,892** levels
+- 21.3.3: **2,893** levels
 - 10.9.1: **2,289** levels
 - 10.8.1: **2,266** levels
 - 21.0.0: **2,185** levels
@@ -135,7 +135,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,063** levels
-- Explore: **15,649** levels
+- Explore: **15,650** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
