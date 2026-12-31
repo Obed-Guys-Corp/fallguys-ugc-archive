@@ -13,35 +13,35 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~229,826**
+- Total indexed levels: **~229,830**
 - Size: **~18.3 GB**
 ### Gamemodes
 - GAMEMODE_GAUNTLET: **171,855** levels
-- GAMEMODE_SURVIVAL: **32,750** levels
+- GAMEMODE_SURVIVAL: **32,754** levels
 - GAMEMODE_POINTS: **24,083** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **183,412** levels
+- THEME_VANILLA: **183,416** levels
 - THEME_RETRO: **45,275** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
 - None: **163,703** levels
-- Hard: **18,460** levels
+- Hard: **18,461** levels
 - Parkour: **18,122** levels
 - Art: **13,652** levels
 - Chill: **13,420** levels
-- Quick: **12,472** levels
-- Hangout: **11,813** levels
+- Quick: **12,473** levels
+- Hangout: **11,814** levels
 - Long: **8,187** levels
-- Practice: **6,186** levels
-- falljam: **6,140** levels
-- Prank: **4,666** levels
+- Practice: **6,188** levels
+- falljam: **6,141** levels
+- Prank: **4,667** levels
 - Puzzle: **3,317** levels
 - Co-op: **3,038** levels
 ### Platforms
-- switch: **61,606** levels
-- ps5: **54,060** levels
+- switch: **61,607** levels
+- ps5: **54,063** levels
 - ps4: **37,549** levels
 - pc_egs: **35,764** levels
 - xsx: **20,324** levels
@@ -64,15 +64,15 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Scubabeans: **5,288** levels
 - Beans of the Round Table: **5,278** levels
 - Random: **5,219** levels
-- Chill Your Beans: **5,009** levels
+- Chill Your Beans: **5,010** levels
 - Long Wall: **4,742** levels
 - Clumsy Shuffle: **4,676** levels
 - Falloween: **4,624** levels
-- Orbital Tumbling: **4,610** levels
-- Falling (in Love) on the Dancefloor: **4,530** levels
+- Orbital Tumbling: **4,611** levels
+- Falling (in Love) on the Dancefloor: **4,531** levels
 - Fall For The Team: **4,475** levels
 - DnB (Drum & Beans): **4,415** levels
-- Carousel Stumble: **4,286** levels
+- Carousel Stumble: **4,287** levels
 - Chimney Bean Bebop: **4,079** levels
 - Temple Tumble: **3,913** levels
 - Survive The Fall: **3,761** levels
@@ -110,7 +110,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.2.1: **6,188** levels
 - 11.6.1: **4,342** levels
 - 21.1.1: **3,624** levels
-- 21.3.3: **3,350** levels
+- 21.3.3: **3,354** levels
 - 10.9.1: **2,289** levels
 - 10.8.1: **2,266** levels
 - 21.0.0: **2,185** levels
@@ -134,8 +134,8 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 20.0.98: **1** level
 - 11.0.0: **1** level
 ### Sources
-- FGAnalyst: **210,047** levels
-- Explore: **16,135** levels
+- FGAnalyst: **210,046** levels
+- Explore: **16,140** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
