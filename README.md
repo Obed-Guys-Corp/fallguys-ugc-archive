@@ -13,35 +13,35 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~229,903**
+- Total indexed levels: **~229,907**
 - Size: **~18.3 GB**
 ### Gamemodes
-- GAMEMODE_GAUNTLET: **171,913** levels
+- GAMEMODE_GAUNTLET: **171,916** levels
 - GAMEMODE_SURVIVAL: **32,761** levels
-- GAMEMODE_POINTS: **24,091** levels
+- GAMEMODE_POINTS: **24,092** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **183,482** levels
+- THEME_VANILLA: **183,486** levels
 - THEME_RETRO: **45,282** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **163,766** levels
+- None: **163,769** levels
 - Hard: **18,464** levels
-- Parkour: **18,126** levels
+- Parkour: **18,127** levels
 - Art: **13,654** levels
 - Chill: **13,423** levels
 - Quick: **12,475** levels
 - Hangout: **11,815** levels
-- Long: **8,189** levels
+- Long: **8,190** levels
 - Practice: **6,188** levels
 - falljam: **6,142** levels
 - Prank: **4,667** levels
 - Puzzle: **3,317** levels
 - Co-op: **3,040** levels
 ### Platforms
-- switch: **61,634** levels
-- ps5: **54,075** levels
+- switch: **61,637** levels
+- ps5: **54,076** levels
 - ps4: **37,563** levels
 - pc_egs: **35,775** levels
 - xsx: **20,331** levels
@@ -58,14 +58,14 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Digifal Guys: **18,083** levels
 - Final Fall: **9,666** levels
 - Tentacle Tantrum: **9,305** levels
-- Falling Stars (Chugu Bam Bam): **7,790** levels
+- Falling Stars (Chugu Bam Bam): **7,791** levels
 - Bean Thieves: **7,649** levels
 - Yatta Yatta: **6,467** levels
 - Scubabeans: **5,288** levels
-- Beans of the Round Table: **5,281** levels
+- Beans of the Round Table: **5,282** levels
 - Random: **5,219** levels
-- Chill Your Beans: **5,011** levels
-- Long Wall: **4,743** levels
+- Chill Your Beans: **5,012** levels
+- Long Wall: **4,744** levels
 - Clumsy Shuffle: **4,677** levels
 - Falloween: **4,625** levels
 - Orbital Tumbling: **4,613** levels
@@ -110,7 +110,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.2.1: **6,188** levels
 - 11.6.1: **4,342** levels
 - 21.1.1: **3,624** levels
-- 21.3.3: **3,426** levels
+- 21.3.3: **3,430** levels
 - 10.9.1: **2,289** levels
 - 10.8.1: **2,266** levels
 - 21.0.0: **2,185** levels
@@ -135,7 +135,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 11.0.0: **1** level
 ### Sources
 - FGAnalyst: **210,039** levels
-- Explore: **16,220** levels
+- Explore: **16,224** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
