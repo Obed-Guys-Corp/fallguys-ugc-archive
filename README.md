@@ -13,20 +13,20 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 
 ## Statistics
 <!-- stats begin -->
-- Total indexed levels: **~230,115**
+- Total indexed levels: **~230,116**
 - Size: **~18.3 GB**
 ### Gamemodes
-- GAMEMODE_GAUNTLET: **172,090** levels
+- GAMEMODE_GAUNTLET: **172,091** levels
 - GAMEMODE_SURVIVAL: **32,774** levels
 - GAMEMODE_POINTS: **24,113** levels
 - GAMEMODE_SLIMECLIMB: **1** level
 ### Themes
-- THEME_VANILLA: **183,661** levels
+- THEME_VANILLA: **183,662** levels
 - THEME_RETRO: **45,315** levels
 - THEME_STAGING: **1** level
 - THEME_MEDIEVAL: **1** level
 ### Tags
-- None: **163,919** levels
+- None: **163,920** levels
 - Hard: **18,482** levels
 - Parkour: **18,144** levels
 - Art: **13,670** levels
@@ -40,7 +40,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Puzzle: **3,318** levels
 - Co-op: **3,042** levels
 ### Platforms
-- switch: **61,731** levels
+- switch: **61,732** levels
 - ps5: **54,120** levels
 - ps4: **37,588** levels
 - pc_egs: **35,791** levels
@@ -69,7 +69,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - Clumsy Shuffle: **4,679** levels
 - Falloween: **4,627** levels
 - Orbital Tumbling: **4,616** levels
-- Falling (in Love) on the Dancefloor: **4,538** levels
+- Falling (in Love) on the Dancefloor: **4,539** levels
 - Fall For The Team: **4,481** levels
 - DnB (Drum & Beans): **4,420** levels
 - Carousel Stumble: **4,291** levels
@@ -109,7 +109,7 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 20.0.2: **6,426** levels
 - 11.2.1: **6,188** levels
 - 11.6.1: **4,342** levels
-- 21.3.3: **3,635** levels
+- 21.3.3: **3,636** levels
 - 21.1.1: **3,624** levels
 - 10.9.1: **2,289** levels
 - 10.8.1: **2,266** levels
@@ -134,8 +134,8 @@ Web version with level search and easier previews can be found at [fga.floyzi.de
 - 20.0.98: **1** level
 - 11.0.0: **1** level
 ### Sources
-- FGAnalyst: **210,025** levels
-- Explore: **16,446** levels
+- FGAnalyst: **210,015** levels
+- Explore: **16,457** levels
 - Discord: **3,628** levels
 - BotLookup: **13** levels
 - Web: **3** levels
